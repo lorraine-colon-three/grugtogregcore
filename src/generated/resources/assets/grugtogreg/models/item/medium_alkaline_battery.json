@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "grugtogreg:item/medium_alkaline_battery"
+  }
+}

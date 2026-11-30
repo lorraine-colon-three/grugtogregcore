@@ -1,0 +1,10 @@
+// 1.20.1	2026-10-15T19:31:02.0328166	Registrate Provider for grugtogreg [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider, Component Item Mapping, Wire Item Mapping]
+7624798dc640198de8b4bd9e0183fecde671cd26 assets/grugtogreg/blockstates/lead-acid_battery.json
+851e2161db0fe872c2be73e31c5177fbaad2e4a4 assets/grugtogreg/lang/en_ud.json
+417952390d23b559fdc99ca003bafc7860485f3b assets/grugtogreg/lang/en_us.json
+5d3301cd525c8026816e9840a386094c36e74367 assets/grugtogreg/models/block/lead-acid_battery.json
+660a9e3db27c9fddf9b1c0742ad2253b64f45765 assets/grugtogreg/models/item/lead-acid_battery.json
+8299f64adedb534dd4ab0c923844c9f8b1a56860 assets/grugtogreg/models/item/medium_alkaline_battery.json
+5e35ce9d064d21746a29a248c06588e8bb2463e3 assets/grugtogreg/models/item/voltaic_pile.json
+23f1f33ec8d0b422f36076ca410a9a181de583fa data/grugtogreg/loot_tables/blocks/lead-acid_battery.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/grugtogreg/tags/items/circuit_component.json

@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"conditions": [{"condition": "minecraft:survives_explosion"}],
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "grugtogreg:mushroom/button",
+					"conditions": [
+						{"condition": "minecraft:block_state_property", "block": "grugtogreg:mushroom/button", "properties": {"age": "0"}}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "grugtogreg:mushroom/portobello",
+					"conditions": [
+						{"condition": "minecraft:block_state_property", "block": "grugtogreg:mushroom/button", "properties": {"age": "1"}}
+					]
+				}
+			],
+			"rolls": 1
+		}
+	]
+}

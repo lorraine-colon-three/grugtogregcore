@@ -1,0 +1,13 @@
+{
+	"variants": {
+		"age=0": {
+			"model": "grugtogreg:block/mushroom/fly_agaric/0"
+		},
+		"age=1": {
+			"model": "grugtogreg:block/mushroom/fly_agaric/1"
+		},
+		"age=2": {
+			"model": "grugtogreg:block/mushroom/fly_agaric/2"
+		}
+	}
+}

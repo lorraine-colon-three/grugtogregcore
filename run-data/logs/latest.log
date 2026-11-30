@@ -1,0 +1,548 @@
+[29Nov2026 23:24:14.968] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\sceni\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.13, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, grugtogreg, --all, --output, C:\Users\sceni\Desktop\mcmod\grugtogregcore\src\generated\resources, --existing, C:\Users\sceni\Desktop\mcmod\grugtogregcore\src\main\resources, --mixin.config, grugtogreg.mixins.json]
+[29Nov2026 23:24:14.974] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.12 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[29Nov2026 23:24:15.099] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[29Nov2026 23:24:15.155] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/sceni/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23129!/ Service=ModLauncher Env=CLIENT
+[29Nov2026 23:24:15.603] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\sceni\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.13\cf01e2179f72bd2829c65f5226d7dd0cfb6c686\javafmllanguage-1.20.1-47.4.13.jar is missing mods.toml file
+[29Nov2026 23:24:15.606] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\sceni\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.13\e3f96129ea14eba84316f2d69816253e228e6e4c\lowcodelanguage-1.20.1-47.4.13.jar is missing mods.toml file
+[29Nov2026 23:24:15.608] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\sceni\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.13\85796906112d9b621a7b2996f8bfda49da991ef0\mclanguage-1.20.1-47.4.13.jar is missing mods.toml file
+[29Nov2026 23:24:15.612] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\sceni\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.13\f77e3021d1eb31d61f8d1b92d18ed4fb3c2806e5\fmlcore-1.20.1-47.4.13.jar is missing mods.toml file
+[29Nov2026 23:24:16.173] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ldlib. Using Mod File: C:\Users\sceni\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\B1CBVXHX\YSOP0G6O_mapped_parchment_2023.09.03-1.20.1\B1CBVXHX-YSOP0G6O_mapped_parchment_2023.09.03-1.20.1.jar
+[29Nov2026 23:24:16.173] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 11 dependencies adding them to mods collection
+[29Nov2026 23:24:21.872] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by grugtogreg.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[29Nov2026 23:24:21.872] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[29Nov2026 23:24:21.891] [main/WARN] [mixin/]: Compatibility level JAVA_16 specified by architectury.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[29Nov2026 23:24:21.892] [main/WARN] [mixin/]: Compatibility level JAVA_16 specified by architectury-common.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[29Nov2026 23:24:21.904] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\sceni\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, grugtogreg, --all, --output, C:\Users\sceni\Desktop\mcmod\grugtogregcore\src\generated\resources, --existing, C:\Users\sceni\Desktop\mcmod\grugtogregcore\src\main\resources]
+[29Nov2026 23:24:21.964] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
+[29Nov2026 23:24:21.966] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[29Nov2026 23:24:22.187] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[29Nov2026 23:24:22.187] [main/INFO] [mixin/]: Selecting config grugtogreg.mixins.json
+[29Nov2026 23:24:22.189] [main/WARN] [mixin/]: Reference map 'grugtogreg.refmap.json' for grugtogreg.mixins.json could not be read. If this is a development environment you can ignore this message
+[29Nov2026 23:24:22.190] [main/INFO] [mixin/]: Selecting config configuration.mixins.json
+[29Nov2026 23:24:22.341] [main/INFO] [mixin/]: Remapping refMap configuration.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.341] [main/INFO] [mixin/]: Selecting config mixinsquared.forge.init.mixins.json
+[29Nov2026 23:24:22.373] [main/INFO] [mixin/]: Selecting config xaerolib.mixins.json
+[29Nov2026 23:24:22.376] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.376] [main/INFO] [mixin/]: Selecting config xaerolib.forge.mixins.json
+[29Nov2026 23:24:22.376] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.377] [main/INFO] [mixin/]: Selecting config flywheel.backend.mixins.json
+[29Nov2026 23:24:22.377] [main/INFO] [mixin/]: Remapping refMap backend-flywheel.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.377] [main/INFO] [mixin/]: Selecting config flywheel.impl.mixins.json
+[29Nov2026 23:24:22.378] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.378] [main/INFO] [mixin/]: Selecting config ponder.mixins.json
+[29Nov2026 23:24:22.378] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.378] [main/INFO] [mixin/]: Selecting config ponder-common.mixins.json
+[29Nov2026 23:24:22.380] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.380] [main/INFO] [mixin/]: Selecting config create.mixins.json
+[29Nov2026 23:24:22.383] [main/INFO] [mixin/]: Remapping refMap create.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.383] [main/INFO] [mixin/]: Selecting config patchouli_xplat.mixins.json
+[29Nov2026 23:24:22.384] [main/INFO] [mixin/]: Remapping refMap patchouli.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.384] [main/INFO] [mixin/]: Selecting config mixins.create_repair.json
+[29Nov2026 23:24:22.388] [main/INFO] [mixin/]: Remapping refMap mixins.create_repair.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.388] [main/INFO] [mixin/]: Selecting config kaleidoscope_tavern.mixins.json
+[29Nov2026 23:24:22.389] [main/WARN] [mixin/]: Reference map 'kaleidoscope_tavern.refmap.json' for kaleidoscope_tavern.mixins.json could not be read. If this is a development environment you can ignore this message
+[29Nov2026 23:24:22.389] [main/INFO] [mixin/]: Selecting config xaeroworldmap.mixins.json
+[29Nov2026 23:24:22.390] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.390] [main/INFO] [mixin/]: Selecting config xaeroworldmap.forge.mixins.json
+[29Nov2026 23:24:22.391] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.391] [main/INFO] [mixin/]: Selecting config architectury.mixins.json
+[29Nov2026 23:24:22.393] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.393] [main/INFO] [mixin/]: Selecting config architectury-common.mixins.json
+[29Nov2026 23:24:22.393] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.393] [main/INFO] [mixin/]: Selecting config powergrid.mixins.json
+[29Nov2026 23:24:22.394] [main/INFO] [mixin/]: Remapping refMap powergrid-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.394] [main/INFO] [mixin/]: Selecting config powergrid.client.mixins.json
+[29Nov2026 23:24:22.395] [main/INFO] [mixin/]: Remapping refMap powergrid-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.395] [main/INFO] [mixin/]: Selecting config powergrid-forge.mixins.json
+[29Nov2026 23:24:22.397] [main/INFO] [mixin/]: Remapping refMap powergrid-forge-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.397] [main/INFO] [mixin/]: Selecting config ldlib-common.mixins.json
+[29Nov2026 23:24:22.400] [main/INFO] [mixin/]: Remapping refMap ldlib-common-1.20.1-ldlib-common-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.400] [main/INFO] [mixin/]: Selecting config ldlib.mixins.json
+[29Nov2026 23:24:22.402] [main/INFO] [mixin/]: Remapping refMap ldlib-forge-1.20.1-ldlib-forge-refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.402] [main/INFO] [mixin/]: Selecting config gtceu.mixins.json
+[29Nov2026 23:24:22.404] [main/INFO] [mixin/]: Remapping refMap gtceu.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.404] [main/INFO] [mixin/]: Selecting config tfc.mixins.json
+[29Nov2026 23:24:22.406] [main/INFO] [mixin/]: Remapping refMap tfc.refmap.json using C:\Users\sceni\Desktop\mcmod\grugtogregcore\build\createSrgToMcp\output.srg
+[29Nov2026 23:24:22.406] [main/INFO] [mixin/]: Selecting config mixinextras.init.mixins.json
+[29Nov2026 23:24:22.472] [main/INFO] [mixin/]: Preparing grugtogreg.mixins.json (2)
+[29Nov2026 23:24:22.489] [main/INFO] [mixin/]: Preparing configuration.mixins.json (2)
+[29Nov2026 23:24:22.512] [main/INFO] [mixin/]: Preparing mixinsquared.forge.init.mixins.json (0)
+[29Nov2026 23:24:22.512] [main/INFO] [mixin/]: Preparing xaerolib.mixins.json (6)
+[29Nov2026 23:24:22.548] [main/INFO] [mixin/]: Preparing xaerolib.forge.mixins.json (0)
+[29Nov2026 23:24:22.548] [main/INFO] [mixin/]: Preparing flywheel.backend.mixins.json (9)
+[29Nov2026 23:24:22.600] [main/INFO] [mixin/]: Preparing flywheel.impl.mixins.json (15)
+[29Nov2026 23:24:22.776] [main/INFO] [mixin/]: Preparing ponder.mixins.json (1)
+[29Nov2026 23:24:22.780] [main/INFO] [mixin/]: Preparing ponder-common.mixins.json (6)
+[29Nov2026 23:24:22.803] [main/INFO] [mixin/]: Preparing patchouli_xplat.mixins.json (10)
+[29Nov2026 23:24:22.815] [main/INFO] [mixin/]: Preparing mixins.create_repair.json (109)
+[29Nov2026 23:24:22.944] [main/INFO] [mixin/]: Preparing kaleidoscope_tavern.mixins.json (0)
+[29Nov2026 23:24:22.945] [main/INFO] [mixin/]: Preparing xaeroworldmap.mixins.json (11)
+[29Nov2026 23:24:22.958] [main/INFO] [mixin/]: Preparing xaeroworldmap.forge.mixins.json (2)
+[29Nov2026 23:24:22.959] [main/INFO] [mixin/]: Preparing architectury.mixins.json (9)
+[29Nov2026 23:24:22.967] [main/INFO] [mixin/]: Preparing architectury-common.mixins.json (10)
+[29Nov2026 23:24:22.986] [main/INFO] [mixin/]: Preparing powergrid.mixins.json (15)
+[29Nov2026 23:24:23.007] [main/INFO] [mixin/]: Preparing powergrid.client.mixins.json (5)
+[29Nov2026 23:24:23.011] [main/INFO] [mixin/]: Preparing powergrid-forge.mixins.json (8)
+[29Nov2026 23:24:23.021] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity)
+[29Nov2026 23:24:23.023] [main/WARN] [mixin/]: @Mixin target vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity was not found powergrid-forge.mixins.json:CookingPotBlockEntityMixin
+[29Nov2026 23:24:23.026] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity)
+[29Nov2026 23:24:23.026] [main/WARN] [mixin/]: @Mixin target vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity was not found powergrid-forge.mixins.json:SkilletBlockEntityMixin
+[29Nov2026 23:24:23.031] [main/INFO] [mixin/]: Preparing ldlib-common.mixins.json (29)
+[29Nov2026 23:24:23.063] [main/INFO] [mixin/]: Preparing ldlib.mixins.json (3)
+[29Nov2026 23:24:23.073] [main/INFO] [mixin/]: Preparing gtceu.mixins.json (72)
+[29Nov2026 23:24:23.155] [main/INFO] [mixin/]: Preparing tfc.mixins.json (76)
+[29Nov2026 23:24:23.329] [main/WARN] [mixin/]: Error loading class: loaderCommon/forge/com/seibel/distanthorizons/common/wrappers/worldGeneration/mimicObject/ChunkLoader (java.lang.ClassNotFoundException: loaderCommon.forge.com.seibel.distanthorizons.common.wrappers.worldGeneration.mimicObject.ChunkLoader)
+[29Nov2026 23:24:23.354] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/sodium/client/render/chunk/compile/pipeline/FluidRenderer (java.lang.ClassNotFoundException: me.jellysquid.mods.sodium.client.render.chunk.compile.pipeline.FluidRenderer)
+[29Nov2026 23:24:23.354] [main/INFO] [mixin/]: Preparing mixinextras.init.mixins.json (0)
+[29Nov2026 23:24:23.354] [main/INFO] [mixin/]: Preparing create.mixins.json (57)
+[29Nov2026 23:24:23.488] [main/INFO] [mixin/]: Prepared 435 mixins in 1.300 sec (3.0ms avg) (0ms load, 0ms transform, 0ms plugin)
+[29Nov2026 23:24:23.722] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [grugtogreg]
+[29Nov2026 23:24:23.759] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[29Nov2026 23:24:23.772] [main/INFO] [mixin/]: Mixing BuiltInRegistriesMixin from create.mixins.json into net.minecraft.core.registries.BuiltInRegistries
+[29Nov2026 23:24:23.775] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$ourRegistriesAreNotEmpty$0(Ljava/util/function/Consumer;Lnet/minecraft/core/Registry;)V to mdb0cf55$lambda$create$ourRegistriesAreNotEmpty$0$0 in create.mixins.json:BuiltInRegistriesMixin
+[29Nov2026 23:24:23.785] [main/INFO] [mixin/]: Mixing accessor.BuiltInRegistriesAccessor from create.mixins.json into net.minecraft.core.registries.BuiltInRegistries
+[29Nov2026 23:24:23.785] [main/INFO] [mixin/]: Renaming @Accessor method create$getWRITABLE_REGISTRY()Lnet/minecraft/core/WritableRegistry; to create$getWRITABLE_REGISTRY_$md$b0cf55$1 in create.mixins.json:accessor.BuiltInRegistriesAccessor
+[29Nov2026 23:24:23.907] [main/INFO] [mixin/]: Mixing inject.MixinGameEvent from architectury-common.mixins.json into net.minecraft.world.level.gameevent.GameEvent
+[29Nov2026 23:24:23.933] [main/INFO] [mixin/]: Mixing inject.MixinBlock from architectury-common.mixins.json into net.minecraft.world.level.block.Block
+[29Nov2026 23:24:23.934] [main/INFO] [mixin/]: Mixing BlockMixin from gtceu.mixins.json into net.minecraft.world.level.block.Block
+[29Nov2026 23:24:23.941] [main/INFO] [mixin/]: Mixing BlockMixin from create.mixins.json into net.minecraft.world.level.block.Block
+[29Nov2026 23:24:23.976] [main/INFO] [mixin/]: Mixing BlockBehaviourAccessor from gtceu.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour
+[29Nov2026 23:24:23.983] [main/INFO] [mixin/]: Mixing accessor.BlockBehaviourAccessor from tfc.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour
+[29Nov2026 23:24:24.000] [main/INFO] [mixin/]: Mixing BlockStateBaseMixin from powergrid.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase
+[29Nov2026 23:24:24.003] [main/INFO] [mixin/]: Mixing accessor.BlockStateBaseAccessor from tfc.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase
+[29Nov2026 23:24:24.022] [main/INFO] [mixin/]: Mixing accessor.StateHolderAccessor from create.mixins.json into net.minecraft.world.level.block.state.StateHolder
+[29Nov2026 23:24:24.051] [main/INFO] [mixin/]: Mixing accessor.EntityAccessor from ponder-common.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.056] [main/INFO] [mixin/]: Mixing bug_fixes.EntityMixin from mixins.create_repair.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.057] [main/INFO] [mixin/]: Mixing EntityMixin from powergrid.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.069] [main/INFO] [mixin/]: Mixing accessor.EntityAccessor from ldlib-common.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.073] [main/INFO] [mixin/]: Mixing EntityMixin from gtceu.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.075] [main/INFO] [mixin/]: Mixing EntityMixin from tfc.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.090] [main/INFO] [mixin/]: Mixing client.EntityContraptionInteractionMixin from create.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.091] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$onSpawnSprintParticle$4(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;Lcom/simibubi/create/content/contraptions/Contraption;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V to mdb0cf55$lambda$create$onSpawnSprintParticle$4$0 in create.mixins.json:client.EntityContraptionInteractionMixin
+[29Nov2026 23:24:24.091] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$onMove$3(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/Entity;Lcom/simibubi/create/content/contraptions/AbstractContraptionEntity;)Z to mdb0cf55$lambda$create$onMove$3$1 in create.mixins.json:client.EntityContraptionInteractionMixin
+[29Nov2026 23:24:24.092] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$contraptionStepSounds$2(Lorg/apache/commons/lang3/mutable/MutableBoolean;Lcom/simibubi/create/content/contraptions/Contraption;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V to mdb0cf55$lambda$create$contraptionStepSounds$2$2 in create.mixins.json:client.EntityContraptionInteractionMixin
+[29Nov2026 23:24:24.092] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$forCollision$1(Lnet/minecraft/world/phys/Vec3;Lorg/apache/logging/log4j/util/TriConsumer;Lcom/simibubi/create/content/contraptions/AbstractContraptionEntity;)V to mdb0cf55$lambda$create$forCollision$1$3 in create.mixins.json:client.EntityContraptionInteractionMixin
+[29Nov2026 23:24:24.092] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$getIntersectionContraptionsStream$0(Lcom/simibubi/create/content/contraptions/AbstractContraptionEntity;)Z to mdb0cf55$lambda$create$getIntersectionContraptionsStream$0$4 in create.mixins.json:client.EntityContraptionInteractionMixin
+[29Nov2026 23:24:24.127] [main/INFO] [mixin/]: Mixing EntityMixin from create.mixins.json into net.minecraft.world.entity.Entity
+[29Nov2026 23:24:24.277] [main/INFO] [mixin/]: Mixing CustomItemUseEffectsMixin from create.mixins.json into net.minecraft.world.entity.LivingEntity
+[29Nov2026 23:24:24.280] [main/INFO] [mixin/]: Mixing LavaSwimmingMixin from create.mixins.json into net.minecraft.world.entity.LivingEntity
+[29Nov2026 23:24:24.284] [main/INFO] [mixin/]: Mixing accessor.LivingEntityAccessor from create.mixins.json into net.minecraft.world.entity.LivingEntity
+[29Nov2026 23:24:24.349] [main/INFO] [mixin/]: Mixing IntegerPropertyAccessor from gtceu.mixins.json into net.minecraft.world.level.block.state.properties.IntegerProperty
+[29Nov2026 23:24:24.363] [main/INFO] [mixin/]: Mixing client.ItemEntityMixin from gtceu.mixins.json into net.minecraft.world.entity.item.ItemEntity
+[29Nov2026 23:24:24.380] [main/INFO] [mixin/]: Mixing PlayerMixin from powergrid.mixins.json into net.minecraft.world.entity.player.Player
+[29Nov2026 23:24:24.382] [main/INFO] [mixin/]: Mixing PlayerDrillMixin from powergrid-forge.mixins.json into net.minecraft.world.entity.player.Player
+[29Nov2026 23:24:24.392] [main/INFO] [mixin/]: Mixing PlayerMixin from tfc.mixins.json into net.minecraft.world.entity.player.Player
+[29Nov2026 23:24:24.393] [main/INFO] [mixin/]: Mixing accessor.PlayerAccessor from tfc.mixins.json into net.minecraft.world.entity.player.Player
+[29Nov2026 23:24:24.396] [main/INFO] [mixin/]: Mixing PlayerMixin from create.mixins.json into net.minecraft.world.entity.player.Player
+[29Nov2026 23:24:24.454] [main/INFO] [mixin/]: Mixing LevelMixin from flywheel.impl.mixins.json into net.minecraft.world.level.Level
+[29Nov2026 23:24:24.455] [main/INFO] [mixin/]: Mixing client.crash_fixes.ContraptionUOEMixin from mixins.create_repair.json into net.minecraft.world.level.Level
+[29Nov2026 23:24:24.455] [main/INFO] [mixin/]: Mixing LevelEntitiesAccessor from powergrid.mixins.json into net.minecraft.world.level.Level
+[29Nov2026 23:24:24.458] [main/INFO] [mixin/]: Mixing LevelMixin from gtceu.mixins.json into net.minecraft.world.level.Level
+[29Nov2026 23:24:24.459] [main/INFO] [mixin/]: Renaming synthetic method lambda$gtceu$updateChunkMultiblocks$0(Lcom/gregtechceu/gtceu/api/pattern/MultiblockState;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V to mdb0cf55$lambda$gtceu$updateChunkMultiblocks$0$0 in gtceu.mixins.json:LevelMixin
+[29Nov2026 23:24:24.470] [main/INFO] [mixin/]: Mixing LevelMixin from tfc.mixins.json into net.minecraft.world.level.Level
+[29Nov2026 23:24:24.524] [main/INFO] [mixin/]: Mixing MixinServerWorld from xaeroworldmap.mixins.json into net.minecraft.server.level.ServerLevel
+[29Nov2026 23:24:24.526] [main/INFO] [mixin/]: Mixing LightningAccessor from powergrid.mixins.json into net.minecraft.server.level.ServerLevel
+[29Nov2026 23:24:24.529] [main/INFO] [mixin/]: Mixing ServerLevelMixin from tfc.mixins.json into net.minecraft.server.level.ServerLevel
+[29Nov2026 23:24:24.532] [main/INFO] [mixin/]: Mixing accessor.ServerLevelAccessor from create.mixins.json into net.minecraft.server.level.ServerLevel
+[29Nov2026 23:24:24.596] [main/INFO] [mixin/]: Mixing inject.MixinFluid from architectury-common.mixins.json into net.minecraft.world.level.material.Fluid
+[29Nov2026 23:24:24.601] [main/INFO] [mixin/]: Mixing inject.MixinItem from architectury-common.mixins.json into net.minecraft.world.item.Item
+[29Nov2026 23:24:24.603] [main/INFO] [mixin/]: Mixing ItemAccessor from powergrid-forge.mixins.json into net.minecraft.world.item.Item
+[29Nov2026 23:24:24.606] [main/INFO] [mixin/]: Mixing accessor.ItemAccessor from tfc.mixins.json into net.minecraft.world.item.Item
+[29Nov2026 23:24:24.648] [main/INFO] [mixin/]: Mixing EntityTypeMixin from flywheel.impl.mixins.json into net.minecraft.world.entity.EntityType
+[29Nov2026 23:24:24.648] [main/INFO] [mixin/]: Mixing inject.MixinEntityType from architectury-common.mixins.json into net.minecraft.world.entity.EntityType
+[29Nov2026 23:24:24.668] [main/INFO] [mixin/]: Mixing BlockEntityTypeMixin from flywheel.impl.mixins.json into net.minecraft.world.level.block.entity.BlockEntityType
+[29Nov2026 23:24:24.719] [main/INFO] [mixin/]: Mixing CreativeModeTabMixin from tfc.mixins.json into net.minecraft.world.item.CreativeModeTab
+[29Nov2026 23:24:24.721] [main/WARN] [mixin/]: Write access to @Mutable @Final field iconGenerator:Ljava/util/function/Supplier; in tfc.mixins.json:CreativeModeTabMixin::handler$zll000$setCreativeTabContentNonDecaying
+[29Nov2026 23:24:24.735] [main/INFO] [mixin/]: Mixing registrate.AbstractRegistrateAccessor from gtceu.mixins.json into com.tterrag.registrate.AbstractRegistrate
+[29Nov2026 23:24:24.754] [main/INFO] [mixin/]: Mixing crash_fixes.FluidBuilderMixin from mixins.create_repair.json into com.tterrag.registrate.builders.FluidBuilder
+[29Nov2026 23:24:24.755] [main/INFO] [mixin/]: Renaming synthetic method lambda$create_repair$bucketProps$3(Lcom/tterrag/registrate/builders/ItemBuilder;Lnet/minecraftforge/fluids/ForgeFlowingFluid$Properties;)V to mdb0cf55$lambda$create_repair$bucketProps$3$0 in mixins.create_repair.json:crash_fixes.FluidBuilderMixin
+[29Nov2026 23:24:24.756] [main/INFO] [mixin/]: Renaming synthetic method lambda$create_repair$blockProps$2(Lcom/tterrag/registrate/builders/BlockBuilder;Lnet/minecraftforge/fluids/ForgeFlowingFluid$Properties;)V to mdb0cf55$lambda$create_repair$blockProps$2$1 in mixins.create_repair.json:crash_fixes.FluidBuilderMixin
+[29Nov2026 23:24:24.756] [main/INFO] [mixin/]: Renaming synthetic method lambda$create_repair$resetFluidProps2$1(Lnet/minecraftforge/fluids/ForgeFlowingFluid$Properties;)V to mdb0cf55$lambda$create_repair$resetFluidProps2$1$2 in mixins.create_repair.json:crash_fixes.FluidBuilderMixin
+[29Nov2026 23:24:24.756] [main/INFO] [mixin/]: Renaming synthetic method lambda$create_repair$resetFluidProps1$0(Lnet/minecraftforge/fluids/ForgeFlowingFluid$Properties;)V to mdb0cf55$lambda$create_repair$resetFluidProps1$0$3 in mixins.create_repair.json:crash_fixes.FluidBuilderMixin
+[29Nov2026 23:24:24.804] [main/INFO] [mixin/]: Mixing MixinServerPlayer from xaerolib.mixins.json into net.minecraft.server.level.ServerPlayer
+[29Nov2026 23:24:24.805] [main/INFO] [mixin/]: Mixing MixinServerPlayer from xaeroworldmap.mixins.json into net.minecraft.server.level.ServerPlayer
+[29Nov2026 23:24:24.807] [main/INFO] [mixin/]: Mixing accessor.ServerPlayerAccessor from ldlib-common.mixins.json into net.minecraft.server.level.ServerPlayer
+[29Nov2026 23:24:24.981] [main/INFO] [mixin/]: Mixing inject.MixinLiquidBlock from architectury-common.mixins.json into net.minecraft.world.level.block.LiquidBlock
+[29Nov2026 23:24:24.986] [main/INFO] [mixin/]: Mixing FallingBlockMixin from tfc.mixins.json into net.minecraft.world.level.block.FallingBlock
+[29Nov2026 23:24:25.008] [main/INFO] [mixin/]: Mixing accessor.DispenserBlockAccessor from tfc.mixins.json into net.minecraft.world.level.block.DispenserBlock
+[29Nov2026 23:24:25.009] [main/INFO] [mixin/]: Renaming @Accessor method accessor$getDispenserRegistry()Ljava/util/Map; to accessor$getDispenserRegistry_$md$b0cf55$0 in tfc.mixins.json:accessor.DispenserBlockAccessor
+[29Nov2026 23:24:25.012] [main/INFO] [mixin/]: Mixing accessor.DispenserBlockAccessor from create.mixins.json into net.minecraft.world.level.block.DispenserBlock
+[29Nov2026 23:24:25.055] [main/INFO] [mixin/]: Mixing SidedRedstoneConnectivityMixin from gtceu.mixins.json into net.minecraft.world.level.block.RedStoneWireBlock
+[29Nov2026 23:24:25.080] [main/INFO] [mixin/]: Mixing accessor.CropBlockAccessor from create.mixins.json into net.minecraft.world.level.block.CropBlock
+[29Nov2026 23:24:25.120] [main/INFO] [mixin/]: Mixing SnowLayerBlockMixin from tfc.mixins.json into net.minecraft.world.level.block.SnowLayerBlock
+[29Nov2026 23:24:25.179] [main/INFO] [mixin/]: Mixing IceBlockMixin from tfc.mixins.json into net.minecraft.world.level.block.IceBlock
+[29Nov2026 23:24:25.217] [main/INFO] [mixin/]: Mixing VineBlockMixin from tfc.mixins.json into net.minecraft.world.level.block.VineBlock
+[29Nov2026 23:24:25.303] [main/INFO] [mixin/]: Mixing ShulkerBoxBlockMixin from create.mixins.json into net.minecraft.world.level.block.ShulkerBoxBlock
+[29Nov2026 23:24:25.318] [main/INFO] [mixin/]: Mixing accessor.ConcretePowderBlockAccessor from create.mixins.json into net.minecraft.world.level.block.ConcretePowderBlock
+[29Nov2026 23:24:25.328] [main/INFO] [mixin/]: Mixing GrowingPlantBlockAccessor from gtceu.mixins.json into net.minecraft.world.level.block.GrowingPlantBlock
+[29Nov2026 23:24:25.395] [main/INFO] [mixin/]: Mixing BeehiveBlockMixin from create.mixins.json into net.minecraft.world.level.block.BeehiveBlock
+[29Nov2026 23:24:25.485] [main/INFO] [mixin/]: Mixing BlockPropertiesAccessor from gtceu.mixins.json into net.minecraft.world.level.block.state.BlockBehaviour$Properties
+[29Nov2026 23:24:25.616] [main/INFO] [mixin/]: Mixing FlowingFluidMixin from tfc.mixins.json into net.minecraft.world.level.material.FlowingFluid
+[29Nov2026 23:24:25.617] [main/INFO] [mixin/]: Mixing accessor.FlowingFluidAccessor from tfc.mixins.json into net.minecraft.world.level.material.FlowingFluid
+[29Nov2026 23:24:25.628] [main/INFO] [mixin/]: Mixing WaterWheelFluidSpreadMixin from create.mixins.json into net.minecraft.world.level.material.FlowingFluid
+[29Nov2026 23:24:25.641] [main/INFO] [mixin/]: Mixing accessor.FlowingFluidAccessor from create.mixins.json into net.minecraft.world.level.material.FlowingFluid
+[29Nov2026 23:24:25.745] [main/INFO] [mixin/]: Mixing MixinFallingBlockEntity from architectury.mixins.json into net.minecraft.world.entity.item.FallingBlockEntity
+[29Nov2026 23:24:25.746] [main/INFO] [mixin/]: Mixing accessor.FallingBlockEntityAccessor from tfc.mixins.json into net.minecraft.world.entity.item.FallingBlockEntity
+[29Nov2026 23:24:25.748] [main/INFO] [mixin/]: Mixing accessor.FallingBlockEntityAccessor from create.mixins.json into net.minecraft.world.entity.item.FallingBlockEntity
+[29Nov2026 23:24:25.748] [main/INFO] [mixin/]: Renaming @Invoker method create$callInit(Lnet/minecraft/world/level/Level;DDDLnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/entity/item/FallingBlockEntity; to create$callInit_$md$b0cf55$0 in create.mixins.json:accessor.FallingBlockEntityAccessor
+[29Nov2026 23:24:25.803] [main/INFO] [mixin/]: Mixing visualmanage.BlockEntityMixin from flywheel.impl.mixins.json into net.minecraft.world.level.block.entity.BlockEntity
+[29Nov2026 23:24:25.804] [main/INFO] [mixin/]: Mixing BlockEntityMixin from ldlib-common.mixins.json into net.minecraft.world.level.block.entity.BlockEntity
+[29Nov2026 23:24:25.993] [main/INFO] [mixin/]: Mixing PistonBlockEntityMixin from tfc.mixins.json into net.minecraft.world.level.block.piston.PistonMovingBlockEntity
+[29Nov2026 23:24:26.039] [main/INFO] [mixin/]: Mixing PrimedTntAccessor from gtceu.mixins.json into net.minecraft.world.entity.item.PrimedTnt
+[29Nov2026 23:24:26.183] [main/INFO] [mixin/]: Mixing accessor.AbstractContainerMenuAccessor from ldlib-common.mixins.json into net.minecraft.world.inventory.AbstractContainerMenu
+[29Nov2026 23:24:26.193] [main/INFO] [mixin/]: Mixing AbstractContainerMenuMixin from tfc.mixins.json into net.minecraft.world.inventory.AbstractContainerMenu
+[29Nov2026 23:24:26.291] [main/INFO] [mixin/]: Mixing MobMixin from tfc.mixins.json into net.minecraft.world.entity.Mob
+[29Nov2026 23:24:26.373] [main/INFO] [mixin/]: Mixing ItemStackMixin from tfc.mixins.json into net.minecraft.world.item.ItemStack
+[29Nov2026 23:24:26.448] [main/INFO] [mixin/]: Mixing AnvilMenuMixin from gtceu.mixins.json into net.minecraft.world.inventory.AnvilMenu
+[29Nov2026 23:24:26.651] [main/INFO] [mixin/]: Mixing SmithingMenuMixin from create.mixins.json into net.minecraft.world.inventory.SmithingMenu
+[29Nov2026 23:24:26.653] [main/INFO] [mixin/]: Renaming synthetic method lambda$create$preventUnbreakingOnBacktanks$0(Lnet/minecraft/world/item/ItemStack;Ljava/util/Map;Lnet/minecraft/world/item/enchantment/Enchantment;Ljava/lang/Integer;)V to mdb0cf55$lambda$create$preventUnbreakingOnBacktanks$0$0 in create.mixins.json:SmithingMenuMixin
+[29Nov2026 23:24:26.770] [main/INFO] [mixin/]: Mixing MixinLightningBolt from architectury-common.mixins.json into net.minecraft.world.entity.LightningBolt
+[29Nov2026 23:24:26.829] [main/INFO] [mixin/]: Mixing TadpoleMixin from tfc.mixins.json into net.minecraft.world.entity.animal.frog.Tadpole
+[29Nov2026 23:24:26.863] [main/INFO] [mixin/]: Mixing BlockItemMixin from create.mixins.json into net.minecraft.world.item.BlockItem
+[29Nov2026 23:24:26.901] [main/INFO] [mixin/]: Mixing inject.MixinBucketItem from architectury-common.mixins.json into net.minecraft.world.item.BucketItem
+[29Nov2026 23:24:26.908] [main/INFO] [mixin/]: Mixing MilkBucketItemMixin from tfc.mixins.json into net.minecraft.world.item.MilkBucketItem
+[29Nov2026 23:24:26.964] [main/INFO] [mixin/]: Mixing accessor.SuspiciousStewItemAccessor from create.mixins.json into net.minecraft.world.item.SuspiciousStewItem
+[29Nov2026 23:24:26.965] [main/INFO] [mixin/]: Renaming @Invoker method create$listPotionEffects(Lnet/minecraft/world/item/ItemStack;Ljava/util/function/Consumer;)V to create$listPotionEffects_$md$b0cf55$0 in create.mixins.json:accessor.SuspiciousStewItemAccessor
+[29Nov2026 23:24:26.981] [main/INFO] [mixin/]: Mixing inject.MixinItemProperties from architectury-common.mixins.json into net.minecraft.world.item.Item$Properties
+[29Nov2026 23:24:27.562] [main/INFO] [mixin/]: Mixing AbstractSkeletonMixin from tfc.mixins.json into net.minecraft.world.entity.monster.AbstractSkeleton
+[29Nov2026 23:24:27.562] [main/INFO] [mixin/]: Renaming synthetic method lambda$inject$reassessWeaponGoal$1(Lnet/minecraft/world/entity/ai/goal/WrappedGoal;)Z to mdb0cf55$lambda$inject$reassessWeaponGoal$1$0 in tfc.mixins.json:AbstractSkeletonMixin
+[29Nov2026 23:24:27.564] [main/INFO] [mixin/]: Renaming synthetic method lambda$inject$reassessWeaponGoal$0(Lnet/minecraft/world/item/Item;)Z to mdb0cf55$lambda$inject$reassessWeaponGoal$0$1 in tfc.mixins.json:AbstractSkeletonMixin
+[29Nov2026 23:24:27.718] [main/INFO] [mixin/]: Mixing accessor.UseOnContextAccessor from create.mixins.json into net.minecraft.world.item.context.UseOnContext
+[29Nov2026 23:24:27.751] [main/INFO] [mixin/]: Mixing accessor.ItemFrameAccessor from create.mixins.json into net.minecraft.world.entity.decoration.ItemFrame
+[29Nov2026 23:24:27.774] [main/INFO] [mixin/]: Mixing accessor.HorseAccessor from tfc.mixins.json into net.minecraft.world.entity.animal.horse.Horse
+[29Nov2026 23:24:27.817] [main/INFO] [mixin/]: Mixing accessor.OcelotAccessor from tfc.mixins.json into net.minecraft.world.entity.animal.Ocelot
+[29Nov2026 23:24:27.871] [main/INFO] [mixin/]: Mixing SheepMixin from powergrid.mixins.json into net.minecraft.world.entity.animal.Sheep
+[29Nov2026 23:24:27.871] [main/INFO] [mixin/]: Renaming synthetic method lambda$powerGrid$extendedShearing$0(Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/entity/player/Player;)V to mdb0cf55$lambda$powerGrid$extendedShearing$0$0 in powergrid.mixins.json:SheepMixin
+[29Nov2026 23:24:27.941] [main/INFO] [mixin/]: Mixing FriendlyByteBufMixin from tfc.mixins.json into net.minecraft.network.FriendlyByteBuf
+[29Nov2026 23:24:27.977] [main/INFO] [mixin/]: Mixing SynchedEntityDataMixin from tfc.mixins.json into net.minecraft.network.syncher.SynchedEntityData
+[29Nov2026 23:24:27.978] [main/WARN] [mixin/]: Write access to @Mutable @Final field lock:Ljava/util/concurrent/locks/ReadWriteLock; in tfc.mixins.json:SynchedEntityDataMixin::handler$znc000$inject$init
+[29Nov2026 23:24:28.009] [main/INFO] [mixin/]: Mixing accessor.ChunkAccessAccessor from tfc.mixins.json into net.minecraft.world.level.chunk.ChunkAccess
+[29Nov2026 23:24:28.019] [main/INFO] [mixin/]: Mixing visualmanage.LevelChunkMixin from flywheel.impl.mixins.json into net.minecraft.world.level.chunk.LevelChunk
+[29Nov2026 23:24:28.020] [main/INFO] [mixin/]: Mixing MixinWorldChunk from xaeroworldmap.mixins.json into net.minecraft.world.level.chunk.LevelChunk
+[29Nov2026 23:24:28.020] [main/INFO] [mixin/]: Mixing LevelChunkMixin from tfc.mixins.json into net.minecraft.world.level.chunk.LevelChunk
+[29Nov2026 23:24:28.152] [main/INFO] [mixin/]: Mixing IngredientAccessor from gtceu.mixins.json into net.minecraft.world.item.crafting.Ingredient
+[29Nov2026 23:24:28.156] [main/INFO] [mixin/]: Renaming @Invoker method create(Ljava/util/stream/Stream;)Lnet/minecraft/world/item/crafting/Ingredient; to create_$md$b0cf55$0 in gtceu.mixins.json:IngredientAccessor
+[29Nov2026 23:24:28.168] [main/INFO] [mixin/]: Mixing inject.MixinFoodPropertiesBuilder from architectury-common.mixins.json into net.minecraft.world.food.FoodProperties$Builder
+[29Nov2026 23:24:28.172] [main/INFO] [mixin/]: Mixing accessor.MobEffectInstanceAccessor from create.mixins.json into net.minecraft.world.effect.MobEffectInstance
+[29Nov2026 23:24:28.211] [main/INFO] [mixin/]: Mixing ServerGamePacketListenerImplAccessor from gtceu.mixins.json into net.minecraft.server.network.ServerGamePacketListenerImpl
+[29Nov2026 23:24:28.232] [main/INFO] [mixin/]: Mixing PotionBrewingAccessor from gtceu.mixins.json into net.minecraft.world.item.alchemy.PotionBrewing
+[29Nov2026 23:24:28.233] [main/INFO] [mixin/]: Renaming @Accessor method getPotionMixes()Ljava/util/List; to getPotionMixes_$md$b0cf55$0 in gtceu.mixins.json:PotionBrewingAccessor
+[29Nov2026 23:24:28.244] [main/INFO] [mixin/]: Mixing ItemValueAccessor from gtceu.mixins.json into net.minecraft.world.item.crafting.Ingredient$ItemValue
+[29Nov2026 23:24:28.272] [main/INFO] [mixin/]: Mixing accessor.AbstractProjectileDispenseBehaviorAccessor from create.mixins.json into net.minecraft.core.dispenser.AbstractProjectileDispenseBehavior
+[29Nov2026 23:24:28.350] [main/INFO] [mixin/]: Mixing HeightmapMixin from tfc.mixins.json into net.minecraft.world.level.levelgen.Heightmap$Types
+[29Nov2026 23:24:28.350] [main/INFO] [mixin/]: Renaming synthetic method lambda$inject$init$0(Ljava/util/function/Predicate;Lnet/minecraft/world/level/block/state/BlockState;)Z to mdb0cf55$lambda$inject$init$0$0 in tfc.mixins.json:HeightmapMixin
+[29Nov2026 23:24:28.351] [main/WARN] [mixin/]: Write access to @Mutable @Final field isOpaque:Ljava/util/function/Predicate; in tfc.mixins.json:HeightmapMixin::handler$zmd000$inject$init
+[29Nov2026 23:24:28.365] [main/INFO] [mixin/]: Mixing ChunkGeneratorMixin from gtceu.mixins.json into net.minecraft.world.level.chunk.ChunkGenerator
+[29Nov2026 23:24:28.367] [main/INFO] [mixin/]: Mixing accessor.ChunkGeneratorAccessor from tfc.mixins.json into net.minecraft.world.level.chunk.ChunkGenerator
+[29Nov2026 23:24:28.420] [main/INFO] [mixin/]: Mixing InventoryMixin from gtceu.mixins.json into net.minecraft.world.entity.player.Inventory
+[29Nov2026 23:24:28.450] [main/INFO] [mixin/]: Mixing accessor.SlotAccessor from ldlib-common.mixins.json into net.minecraft.world.inventory.Slot
+[29Nov2026 23:24:28.494] [main/INFO] [mixin/]: Mixing ShapedRecipeAccessor from gtceu.mixins.json into net.minecraft.world.item.crafting.ShapedRecipe
+[29Nov2026 23:24:28.494] [main/INFO] [mixin/]: Renaming @Invoker method callKeyFromJson(Lcom/google/gson/JsonObject;)Ljava/util/Map; to callKeyFromJson_$md$b0cf55$0 in gtceu.mixins.json:ShapedRecipeAccessor
+[29Nov2026 23:24:28.498] [main/INFO] [mixin/]: Renaming @Invoker method callPatternFromJson(Lcom/google/gson/JsonArray;)[Ljava/lang/String; to callPatternFromJson_$md$b0cf55$1 in gtceu.mixins.json:ShapedRecipeAccessor
+[29Nov2026 23:24:28.510] [main/INFO] [mixin/]: Renaming @Invoker method callDissolvePattern([Ljava/lang/String;Ljava/util/Map;II)Lnet/minecraft/core/NonNullList; to callDissolvePattern_$md$b0cf55$2 in gtceu.mixins.json:ShapedRecipeAccessor
+[29Nov2026 23:24:28.517] [main/INFO] [mixin/]: Renaming @Invoker method callShrink([Ljava/lang/String;)[Ljava/lang/String; to callShrink_$md$b0cf55$3 in gtceu.mixins.json:ShapedRecipeAccessor
+[29Nov2026 23:24:28.550] [main/INFO] [mixin/]: Mixing RepairItemRecipeMixin from gtceu.mixins.json into net.minecraft.world.item.crafting.RepairItemRecipe
+[29Nov2026 23:24:28.672] [main/INFO] [mixin/]: Mixing LootingEnchantFunctionMixin from create.mixins.json into net.minecraft.world.level.storage.loot.functions.LootingEnchantFunction
+[29Nov2026 23:24:28.730] [main/INFO] [mixin/]: Mixing DimensionTypeMixin from tfc.mixins.json into net.minecraft.world.level.dimension.DimensionType
+[29Nov2026 23:24:28.826] [main/INFO] [mixin/]: Mixing OreConfigurationMixin from gtceu.mixins.json into net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration
+[29Nov2026 23:24:28.826] [main/INFO] [mixin/]: Renaming synthetic method lambda$gtceu$init$0(Lnet/minecraft/world/level/levelgen/feature/configurations/OreConfiguration$TargetBlockState;)Z to mdb0cf55$lambda$gtceu$init$0$0 in gtceu.mixins.json:OreConfigurationMixin
+[29Nov2026 23:24:29.094] [main/INFO] [mixin/]: Mixing BiomeMixin from tfc.mixins.json into net.minecraft.world.level.biome.Biome
+[29Nov2026 23:24:29.097] [main/INFO] [mixin/]: Mixing accessor.BiomeAccessor from tfc.mixins.json into net.minecraft.world.level.biome.Biome
+[29Nov2026 23:24:29.125] [main/INFO] [mixin/]: Mixing MixinClientLevel from xaerolib.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[29Nov2026 23:24:29.125] [main/INFO] [mixin/]: Mixing MixinClientWorld from xaeroworldmap.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[29Nov2026 23:24:29.126] [main/INFO] [mixin/]: Mixing MixinClientLevel from architectury.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[29Nov2026 23:24:29.126] [main/INFO] [mixin/]: Mixing client.ClientLevelAccessor from gtceu.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[29Nov2026 23:24:29.129] [main/INFO] [mixin/]: Mixing client.ClientLevelMixin from tfc.mixins.json into net.minecraft.client.multiplayer.ClientLevel
+[29Nov2026 23:24:29.129] [main/INFO] [mixin/]: Renaming synthetic method lambda$getSkyColorWithColormap$0(III)Lnet/minecraft/world/phys/Vec3; to mdb0cf55$lambda$getSkyColorWithColormap$0$0 in tfc.mixins.json:client.ClientLevelMixin
+[29Nov2026 23:24:29.566] [modloading-worker-0/INFO] [mixin/]: Mixing client.AccessorScreen from patchouli_xplat.mixins.json into net.minecraft.client.gui.screens.Screen
+[29Nov2026 23:24:29.574] [modloading-worker-0/INFO] [mixin/]: Mixing compat.xaeros.XaeroPauseScreenOverrideMixin from create.mixins.json into net.minecraft.client.gui.screens.Screen
+[29Nov2026 23:24:29.585] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 1a1a9a2819b4f89f78caec41b55ed8cb222fa24b
+[29Nov2026 23:24:29.588] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair 1.3.0 initializing! Commit hash: ec9335230e00794f01bee08db2242e6a0bcb81e3
+[29Nov2026 23:24:29.589] [modloading-worker-0/INFO] [ch.voidlee.repair.Repair/]: Create Repair modifies Create heavily to fix bugs! This should be regarded to any log-consumers.
+[29Nov2026 23:24:29.589] [modloading-worker-0/WARN] [ch.voidlee.repair.Repair/]: Create Repair requires Fabric Mixin for some of its fixes, which isn't present. The mod will work fine, but those fixes will be disabled. This can be resolved by installing either Mixinbooster (recommended) or Sinytra Connector
+[29Nov2026 23:24:29.594] [modloading-worker-0/INFO] [GregTechCEu/]: GregTechCEu is initializing...
+[29Nov2026 23:24:29.605] [modloading-worker-0/INFO] [net.dries007.tfc.TerraFirmaCraft/]: Initializing TerraFirmaCraft
+[29Nov2026 23:24:29.606] [modloading-worker-0/INFO] [net.dries007.tfc.TerraFirmaCraft/]: Options: Assertions Enabled = false, Bootstrap = false, Test = false, Debug Logging = true
+[29Nov2026 23:24:29.626] [modloading-worker-0/INFO] [mixin/]: Mixing SoundEntryBuilderMixin from powergrid.mixins.json into com.simibubi.create.AllSoundEvents$SoundEntryBuilder
+[29Nov2026 23:24:29.626] [modloading-worker-0/INFO] [LowDragLib/]: LowDragLib is initializing on platform: Forge
+[29Nov2026 23:24:29.637] [modloading-worker-0/INFO] [mixin/]: Mixing KineticBlockEntityAccessor from powergrid.mixins.json into com.simibubi.create.content.kinetics.base.KineticBlockEntity
+[29Nov2026 23:24:29.645] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.SmartBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.foundation.blockEntity.SmartBlockEntity
+[29Nov2026 23:24:29.655] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.13, for MC 1.20.1 with MCP 20230612.114412
+[29Nov2026 23:24:29.656] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.13 Initialized
+[29Nov2026 23:24:29.675] [modloading-worker-0/INFO] [mixin/]: Mixing ReloadableResourceManagerMixin from ldlib-common.mixins.json into net.minecraft.server.packs.resources.ReloadableResourceManager
+[29Nov2026 23:24:29.694] [modloading-worker-0/INFO] [mixin/]: Mixing OptionsMixin from flywheel.backend.mixins.json into net.minecraft.client.Options
+[29Nov2026 23:24:29.695] [modloading-worker-0/INFO] [mixin/]: Mixing client.OptionsMixin from mixins.create_repair.json into net.minecraft.client.Options
+[29Nov2026 23:24:29.723] [modloading-worker-0/INFO] [mixin/]: Mixing ModelBakeryMixin from ldlib-common.mixins.json into net.minecraft.client.resources.model.ModelBakery
+[29Nov2026 23:24:29.723] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$injectLoadModel$0(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/resources/model/UnbakedModel; to mdb0cf55$lambda$injectLoadModel$0$0 in ldlib-common.mixins.json:ModelBakeryMixin
+[29Nov2026 23:24:29.726] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.ModelBakeryAccessor from ldlib-common.mixins.json into net.minecraft.client.resources.model.ModelBakery
+[29Nov2026 23:24:29.753] [modloading-worker-0/INFO] [mixin/]: Mixing TextureAtlasMixin from ldlib-common.mixins.json into net.minecraft.client.renderer.texture.TextureAtlas
+[29Nov2026 23:24:29.761] [modloading-worker-0/INFO] [mixin/]: Mixing client.GuiGraphicsAccessor from gtceu.mixins.json into net.minecraft.client.gui.GuiGraphics
+[29Nov2026 23:24:29.764] [modloading-worker-0/INFO] [mixin/]: Mixing client.GuiGraphicsMixin from gtceu.mixins.json into net.minecraft.client.gui.GuiGraphics
+[29Nov2026 23:24:29.774] [modloading-worker-0/INFO] [mixin/]: Mixing client.accessor.ParticleEngineAccessor from ponder.mixins.json into net.minecraft.client.particle.ParticleEngine
+[29Nov2026 23:24:29.776] [modloading-worker-0/INFO] [mixin/]: Mixing ParticleEngineMixin from ldlib-common.mixins.json into net.minecraft.client.particle.ParticleEngine
+[29Nov2026 23:24:29.777] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$injectTick$0(Ljava/util/Map$Entry;)Z to mdb0cf55$lambda$injectTick$0$0 in ldlib-common.mixins.json:ParticleEngineMixin
+[29Nov2026 23:24:29.778] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.ParticleEngineAccessor from ldlib-common.mixins.json into net.minecraft.client.particle.ParticleEngine
+[29Nov2026 23:24:29.794] [modloading-worker-0/INFO] [mixin/]: Mixing client.AccessorKeyMapping from patchouli_xplat.mixins.json into net.minecraft.client.KeyMapping
+[29Nov2026 23:24:29.794] [modloading-worker-0/INFO] [mixin/]: Renaming @Accessor method getAllKeyMappings()Ljava/util/Map; to getAllKeyMappings_$md$b0cf55$0 in patchouli_xplat.mixins.json:client.AccessorKeyMapping
+[29Nov2026 23:24:29.800] [modloading-worker-0/INFO] [mixin/]: Mixing client.MultiPlayerGameModeMixin from gtceu.mixins.json into net.minecraft.client.multiplayer.MultiPlayerGameMode
+[29Nov2026 23:24:29.804] [modloading-worker-0/INFO] [mixin/]: Mixing client.MultiPlayerGameModeMixin from tfc.mixins.json into net.minecraft.client.multiplayer.MultiPlayerGameMode
+[29Nov2026 23:24:29.804] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$inject$useItemOn$0(Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/item/ItemStack;ILorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lnet/minecraft/world/InteractionResult;)V to mdb0cf55$lambda$inject$useItemOn$0$0 in tfc.mixins.json:client.MultiPlayerGameModeMixin
+[29Nov2026 23:24:29.826] [modloading-worker-0/INFO] [Grug to Greg/]: Evil lesbian tgirl activities initializing... BEWARE!!!
+[29Nov2026 23:24:29.828] [modloading-worker-0/INFO] [mixin/]: Mixing client.accessor.LocalPlayerAccessor from tfc.mixins.json into net.minecraft.client.player.LocalPlayer
+[29Nov2026 23:24:29.830] [modloading-worker-0/INFO] [mixin/]: Mixing client.HeavyBootsOnPlayerMixin from create.mixins.json into net.minecraft.client.player.LocalPlayer
+[29Nov2026 23:24:29.838] [modloading-worker-0/INFO] [mixin/]: Mixing MixinLevelEvent from architectury.mixins.json into net.minecraftforge.event.level.LevelEvent
+[29Nov2026 23:24:29.847] [modloading-worker-0/INFO] [mixin/]: Mixing MinecraftMixin from configuration.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.848] [modloading-worker-0/INFO] [mixin/]: Mixing MinecraftMixin from flywheel.impl.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.851] [modloading-worker-0/INFO] [mixin/]: Mixing client.WindowResizeMixin from ponder-common.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.852] [modloading-worker-0/INFO] [mixin/]: Mixing MixinMinecraftClient from xaeroworldmap.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.852] [modloading-worker-0/INFO] [mixin/]: Mixing MixinForgeMinecraftClient from xaeroworldmap.forge.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.853] [modloading-worker-0/INFO] [mixin/]: Mixing MixinMinecraft from architectury.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.853] [modloading-worker-0/INFO] [mixin/]: Mixing client.MinecraftMixin from tfc.mixins.json into net.minecraft.client.Minecraft
+[29Nov2026 23:24:29.907] [modloading-worker-0/INFO] [mixin/]: Mixing AbstractClientPlayerAccessor from flywheel.backend.mixins.json into net.minecraft.client.player.AbstractClientPlayer
+[29Nov2026 23:24:29.911] [modloading-worker-0/INFO] [mixin/]: Mixing client.AbstractClientPlayerAccessor from gtceu.mixins.json into net.minecraft.client.player.AbstractClientPlayer
+[29Nov2026 23:24:29.930] [modloading-worker-0/INFO] [mixin/]: Mixing jei.FluidHelperMixin from gtceu.mixins.json into mezz.jei.forge.platform.FluidHelper
+[29Nov2026 23:24:29.942] [modloading-worker-0/INFO] [mixin/]: Mixing registrate.RegistrateDataProviderAccessor from gtceu.mixins.json into com.tterrag.registrate.providers.RegistrateDataProvider
+[29Nov2026 23:24:29.942] [modloading-worker-0/INFO] [mixin/]: Renaming @Accessor method gtceu$getTypes()Lcom/google/common/collect/BiMap; to gtceu$getTypes_$md$b0cf55$0 in gtceu.mixins.json:registrate.RegistrateDataProviderAccessor
+[29Nov2026 23:24:29.951] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.FontAccessor from create.mixins.json into net.minecraft.client.gui.Font
+[29Nov2026 23:24:29.969] [modloading-worker-0/INFO] [org.patryk3211.powergrid.PowerGrid/]: Power grid starting, prepare to be electrocuted
+[29Nov2026 23:24:29.970] [modloading-worker-0/INFO] [mixin/]: Mixing MixinMinecraftServer from xaeroworldmap.mixins.json into net.minecraft.server.MinecraftServer
+[29Nov2026 23:24:29.978] [modloading-worker-0/INFO] [mixin/]: Mixing client.LevelRendererMixin from gtceu.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:29.980] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$gtceu$handleAOEOutline$1(Lnet/minecraft/client/renderer/LevelRenderer;Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/world/entity/Entity;DDDLcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/core/BlockPos;)V to mdb0cf55$lambda$gtceu$handleAOEOutline$1$0 in gtceu.mixins.json:client.LevelRendererMixin
+[29Nov2026 23:24:29.980] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$gtceu$handleAOEOutline$0(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;)I to mdb0cf55$lambda$gtceu$handleAOEOutline$0$1 in gtceu.mixins.json:client.LevelRendererMixin
+[29Nov2026 23:24:29.998] [modloading-worker-0/INFO] [mixin/]: Mixing LevelRendererAccessor from flywheel.backend.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.001] [modloading-worker-0/INFO] [mixin/]: Mixing fix.FixFabulousDepthMixin from flywheel.impl.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.001] [modloading-worker-0/INFO] [mixin/]: Mixing visualmanage.LevelRendererMixin from flywheel.impl.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.002] [modloading-worker-0/INFO] [mixin/]: Mixing client.MixinLevelRenderer from patchouli_xplat.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.003] [modloading-worker-0/INFO] [mixin/]: Mixing WorldRendererMixin from ldlib-common.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.004] [modloading-worker-0/INFO] [mixin/]: Mixing client.LevelRendererMixin from tfc.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.005] [modloading-worker-0/INFO] [mixin/]: Mixing client.accessor.LevelRendererAccessor from tfc.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.006] [modloading-worker-0/INFO] [mixin/]: Renaming @Invoker method invoke$renderShape(Lcom/mojang/blaze3d/vertex/PoseStack;Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/world/phys/shapes/VoxelShape;DDDFFFF)V to invoke$renderShape_$md$b0cf55$2 in tfc.mixins.json:client.accessor.LevelRendererAccessor
+[29Nov2026 23:24:30.009] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.LevelRendererAccessor from create.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.016] [modloading-worker-0/INFO] [mixin/]: Mixing client.LevelRendererMixin from create.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.016] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$create$onDestroyBlockProgress$0(J)Ljava/util/SortedSet; to mdb0cf55$lambda$create$onDestroyBlockProgress$0$3 in create.mixins.json:client.LevelRendererMixin
+[29Nov2026 23:24:30.019] [modloading-worker-0/INFO] [mixin/]: Mixing LevelRendererMixin from flywheel.impl.mixins.json into net.minecraft.client.renderer.LevelRenderer
+[29Nov2026 23:24:30.139] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.AbstractContainerScreenAccessor from ldlib-common.mixins.json into net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+[29Nov2026 23:24:30.169] [modloading-worker-0/INFO] [mixin/]: Mixing client.ModelManagerMixin from gtceu.mixins.json into net.minecraft.client.resources.model.ModelManager
+[29Nov2026 23:24:30.177] [modloading-worker-0/WARN] [mixin/]: Error loading class: org/embeddedt/modernfix/api/entrypoint/ModernFixClientIntegration (java.lang.ClassNotFoundException: org.embeddedt.modernfix.api.entrypoint.ModernFixClientIntegration)
+[29Nov2026 23:24:30.193] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.BlockLootSubProviderAccessor from create.mixins.json into net.minecraft.data.loot.BlockLootSubProvider
+[29Nov2026 23:24:30.193] [modloading-worker-0/INFO] [mixin/]: Renaming @Accessor method create$HAS_SILK_TOUCH()Lnet/minecraft/world/level/storage/loot/predicates/LootItemCondition$Builder; to create$HAS_SILK_TOUCH_$md$b0cf55$0 in create.mixins.json:accessor.BlockLootSubProviderAccessor
+[29Nov2026 23:24:30.211] [modloading-worker-0/ERROR] [org.patryk3211.powergrid.PowerGrid/]: Native backend failed to load. Accelerated solver will not be available!
+java.lang.UnsatisfiedLinkError: no powergridNative7 in java.library.path: C:\Users\sceni\.gradle\jdks\eclipse_adoptium-17-amd64-windows\jdk-17.0.12+7\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Eclipse Adoptium\jre-11.0.20.101-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Live\Shared;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Users\sceni\AppData\Local\Programs\Python\Launcher\;C:\Users\sceni\AppData\Local\Microsoft\WindowsApps;C:\Users\sceni\.dotnet\tools;C:\Users\sceni\AppData\Local\spicetify;C:\Users\sceni\AppData\Local\GitHubDesktop\bin;.
+	at java.lang.ClassLoader.loadLibrary(ClassLoader.java:2434) ~[?:?]
+	at java.lang.Runtime.loadLibrary0(Runtime.java:818) ~[?:?]
+	at java.lang.System.loadLibrary(System.java:1993) ~[?:?]
+	at org.patryk3211.powergrid.electricity.sim.solver.NativeMNA.tryLoad(NativeMNA.java:69) ~[eWiBLJ9R-CBWW1upo_mapped_parchment_2023.09.03-1.20.1.jar%23205!/:?]
+	at org.patryk3211.powergrid.PowerGrid.init(PowerGrid.java:81) ~[eWiBLJ9R-CBWW1upo_mapped_parchment_2023.09.03-1.20.1.jar%23205!/:?]
+	at org.patryk3211.powergrid.forge.PowerGridImpl.<init>(PowerGridImpl.java:110) ~[eWiBLJ9R-CBWW1upo_mapped_parchment_2023.09.03-1.20.1.jar%23205!/:?]
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?]
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?]
+	at net.minecraftforge.fml.javafmlmod.FMLModContainer.constructMod(FMLModContainer.java:77) ~[javafmllanguage-1.20.1-47.4.13.jar%23192!/:?]
+	at net.minecraftforge.fml.ModContainer.lambda$buildTransitionHandler$5(ModContainer.java:126) ~[fmlcore-1.20.1-47.4.13.jar%23195!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?]
+[29Nov2026 23:24:30.214] [modloading-worker-0/INFO] [mixin/]: Mixing RecipeManagerMixin from gtceu.mixins.json into net.minecraft.world.item.crafting.RecipeManager
+[29Nov2026 23:24:30.216] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$gtceu$cloneVanillaRecipes$0(Lcom/gregtechceu/gtceu/api/recipe/GTRecipeType;Lnet/minecraft/world/item/crafting/RecipeType;Ljava/util/List;)V to mdb0cf55$lambda$gtceu$cloneVanillaRecipes$0$0 in gtceu.mixins.json:RecipeManagerMixin
+[29Nov2026 23:24:30.226] [modloading-worker-0/INFO] [mixin/]: Mixing RecipeManagerMixin from tfc.mixins.json into net.minecraft.world.item.crafting.RecipeManager
+[29Nov2026 23:24:30.226] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.RecipeManagerAccessor from tfc.mixins.json into net.minecraft.world.item.crafting.RecipeManager
+[29Nov2026 23:24:30.246] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered configuration config for auto-sync function
+[29Nov2026 23:24:30.268] [modloading-worker-0/INFO] [mixin/]: Mixing MixinRenderTypeAccessor from xaerolib.mixins.json into net.minecraft.client.renderer.RenderType
+[29Nov2026 23:24:30.274] [modloading-worker-0/INFO] [mixin/]: Mixing client.accessor.RenderTypeAccessor from ponder-common.mixins.json into net.minecraft.client.renderer.RenderType
+[29Nov2026 23:24:30.274] [modloading-worker-0/INFO] [mixin/]: Renaming @Invoker method catnip$create(Ljava/lang/String;Lcom/mojang/blaze3d/vertex/VertexFormat;Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;IZZLnet/minecraft/client/renderer/RenderType$CompositeState;)Lnet/minecraft/client/renderer/RenderType$CompositeRenderType; to catnip$create_$md$b0cf55$0 in ponder-common.mixins.json:client.accessor.RenderTypeAccessor
+[29Nov2026 23:24:30.283] [modloading-worker-0/INFO] [mixin/]: Mixing PoseStackAccessor from flywheel.impl.mixins.json into com.mojang.blaze3d.vertex.PoseStack
+[29Nov2026 23:24:30.286] [modloading-worker-0/INFO] [mixin/]: Mixing PoseStackMixin from flywheel.impl.mixins.json into com.mojang.blaze3d.vertex.PoseStack
+[29Nov2026 23:24:30.288] [modloading-worker-0/INFO] [mixin/]: Mixing fix.FixNormalScalingMixin from flywheel.impl.mixins.json into com.mojang.blaze3d.vertex.PoseStack
+[29Nov2026 23:24:30.307] [modloading-worker-0/INFO] [mixin/]: Mixing dev.datagen.FixParallelKeyMappingRegistrationMixin from gtceu.mixins.json into net.minecraftforge.client.settings.KeyMappingLookup
+[29Nov2026 23:24:30.331] [modloading-worker-0/INFO] [mixin/]: Mixing client.CameraMixin from create.mixins.json into net.minecraft.client.Camera
+[29Nov2026 23:24:30.331] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[29Nov2026 23:24:30.365] [modloading-worker-0/INFO] [mixin/]: Mixing client.ItemColorsMixin from tfc.mixins.json into net.minecraft.client.color.item.ItemColors
+[29Nov2026 23:24:30.368] [modloading-worker-0/INFO] [mixin/]: Mixing client.compat.sodium.ItemColorsMixin from tfc.mixins.json into net.minecraft.client.color.item.ItemColors
+[29Nov2026 23:24:30.369] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$getColorProviderWithRottenFood$0(Lnet/minecraft/world/item/ItemStack;I)I to mdb0cf55$lambda$getColorProviderWithRottenFood$0$0 in tfc.mixins.json:client.compat.sodium.ItemColorsMixin
+[29Nov2026 23:24:30.384] [modloading-worker-0/INFO] [mixin/]: Mixing client.accessor.GameRendererAccessor from ponder-common.mixins.json into net.minecraft.client.renderer.GameRenderer
+[29Nov2026 23:24:30.391] [modloading-worker-0/INFO] [mixin/]: Mixing client.GameRendererMixin from create.mixins.json into net.minecraft.client.renderer.GameRenderer
+[29Nov2026 23:24:30.410] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.GuiAccessor from create.mixins.json into net.minecraft.client.gui.Gui
+[29Nov2026 23:24:30.410] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[29Nov2026 23:24:30.436] [modloading-worker-0/INFO] [mixin/]: Mixing MixinAbstractButton from xaerolib.mixins.json into net.minecraft.client.gui.components.AbstractButton
+[29Nov2026 23:24:30.458] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[29Nov2026 23:24:30.462] [modloading-worker-0/INFO] [mixin/]: Mixing client.MixinInventoryScreen from patchouli_xplat.mixins.json into net.minecraft.client.gui.screens.inventory.InventoryScreen
+[29Nov2026 23:24:30.473] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered gtceu config for auto-sync function
+[29Nov2026 23:24:30.488] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[29Nov2026 23:24:30.491] [modloading-worker-0/INFO] [GregTechCEu/]: High-Tier is Enabled.
+[29Nov2026 23:24:30.500] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[29Nov2026 23:24:30.505] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[29Nov2026 23:24:30.513] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.568] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.VertexFormatAccessor from ldlib-common.mixins.json into com.mojang.blaze3d.vertex.VertexFormat
+[29Nov2026 23:24:30.582] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.633] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.636] [modloading-worker-0/INFO] [mixin/]: Mixing ItemRendererMixin from ldlib-common.mixins.json into net.minecraft.client.renderer.entity.ItemRenderer
+[29Nov2026 23:24:30.653] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.661] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.666] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[29Nov2026 23:24:30.667] [modloading-worker-0/INFO] [mixin/]: Mixing ItemModelShaperMixin from ldlib-common.mixins.json into net.minecraft.client.renderer.ItemModelShaper
+[29Nov2026 23:24:30.669] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[29Nov2026 23:24:30.669] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$injectGetModel$0(Lcom/lowdragmc/lowdraglib/client/renderer/IRenderer;Lnet/minecraft/world/item/ItemStack;Lcom/lowdragmc/lowdraglib/client/renderer/IRenderer;)Lnet/minecraft/client/resources/model/BakedModel; to mdb0cf55$lambda$injectGetModel$0$0 in ldlib-common.mixins.json:ItemModelShaperMixin
+[29Nov2026 23:24:30.679] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[29Nov2026 23:24:30.692] [modloading-worker-0/INFO] [mixin/]: Mixing PlayerListMixin from configuration.mixins.json into net.minecraft.server.players.PlayerList
+[29Nov2026 23:24:30.693] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$configuration_sendServerConfigs$0(Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;)V to mdb0cf55$lambda$configuration_sendServerConfigs$0$0 in configuration.mixins.json:PlayerListMixin
+[29Nov2026 23:24:30.694] [modloading-worker-0/INFO] [mixin/]: Mixing MixinPlayerList from xaerolib.mixins.json into net.minecraft.server.players.PlayerList
+[29Nov2026 23:24:30.695] [modloading-worker-0/INFO] [mixin/]: Mixing MixinPlayerList from xaeroworldmap.mixins.json into net.minecraft.server.players.PlayerList
+[29Nov2026 23:24:30.814] [modloading-worker-0/INFO] [mixin/]: Mixing client.PlayerRendererMixin from create.mixins.json into net.minecraft.client.renderer.entity.player.PlayerRenderer
+[29Nov2026 23:24:30.864] [modloading-worker-0/INFO] [mixin/]: Mixing client.BlockModelMixin from gtceu.mixins.json into net.minecraft.client.renderer.block.model.BlockModel
+[29Nov2026 23:24:30.908] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[29Nov2026 23:24:30.924] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 11.60 ms
+[29Nov2026 23:24:30.944] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.BasinBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.processing.basin.BasinBlockEntity
+[29Nov2026 23:24:30.988] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.lost_capabilities.DepotMountedStorageMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.depot.storage.DepotMountedStorage
+[29Nov2026 23:24:31.020] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.farlands_ejector.EjectorBlockMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.depot.EjectorBlock
+[29Nov2026 23:24:31.103] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.FluidTankBlockMixin from mixins.create_repair.json into com.simibubi.create.content.fluids.tank.FluidTankBlock
+[29Nov2026 23:24:31.131] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ItemDrainBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.fluids.drain.ItemDrainBlockEntity
+[29Nov2026 23:24:31.136] [modloading-worker-0/INFO] [mixin/]: Mixing BasinRecipeMixin from powergrid-forge.mixins.json into com.simibubi.create.content.processing.basin.BasinRecipe
+[29Nov2026 23:24:31.230] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.AbstractContraptionEntityMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.AbstractContraptionEntity
+[29Nov2026 23:24:31.240] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.CarriageContraptionEntityMixin from mixins.create_repair.json into com.simibubi.create.content.trains.entity.CarriageContraptionEntity
+[29Nov2026 23:24:31.269] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.dupes.DeployerNotifyUpdateMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.deployer.DeployerBlock
+[29Nov2026 23:24:31.292] [modloading-worker-0/INFO] [mixin/]: Mixing tweaks.HarvesterMovementBehaviourMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.actors.harvester.HarvesterMovementBehaviour
+[29Nov2026 23:24:31.302] [modloading-worker-0/INFO] [mixin/]: Mixing tweaks.PloughMovementBehaviourMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.actors.plough.PloughMovementBehaviour
+[29Nov2026 23:24:31.345] [modloading-worker-0/INFO] [mixin/]: Mixing TagValueAccessor from gtceu.mixins.json into net.minecraft.world.item.crafting.Ingredient$TagValue
+[29Nov2026 23:24:31.389] [modloading-worker-0/INFO] [mixin/]: Mixing tweaks.ContraptionMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.Contraption
+[29Nov2026 23:24:31.633] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.ItemStackHandlerAccessor from mixins.create_repair.json into net.minecraftforge.items.ItemStackHandler
+[29Nov2026 23:24:31.639] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SmartObserverBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.redstone.smartObserver.SmartObserverBlockEntity
+[29Nov2026 23:24:31.661] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ItemVaultBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.vault.ItemVaultBlockEntity
+[29Nov2026 23:24:31.707] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.BlueprintEntityMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.blueprint.BlueprintEntity
+[29Nov2026 23:24:31.778] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.dupes.voiding.TreeFertilizerItemMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.TreeFertilizerItem
+[29Nov2026 23:24:31.837] [modloading-worker-0/INFO] [mixin/]: Mixing client.bug_fixes.interaction_range.ClipboardScreenMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.clipboard.ClipboardScreen
+[29Nov2026 23:24:31.838] [modloading-worker-0/INFO] [mixin/]: Mixing client.crash_fixes.ClipboardScreenMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.clipboard.ClipboardScreen
+[29Nov2026 23:24:31.873] [modloading-worker-0/INFO] [mixin/]: Mixing crash_fixes.CatnipServicesMixin from mixins.create_repair.json into net.createmod.catnip.platform.CatnipServices
+[29Nov2026 23:24:31.891] [modloading-worker-0/INFO] [mixin/]: Mixing client.crash_fixes.StitchedSpriteMixin from mixins.create_repair.json into net.createmod.catnip.render.StitchedSprite
+[29Nov2026 23:24:31.893] [modloading-worker-0/WARN] [mixin/]: Write access to @Mutable @Final field ALL:Ljava/util/Map; in mixins.create_repair.json:client.crash_fixes.StitchedSpriteMixin::handler$zfp000$create_repair$concurrentMap
+[29Nov2026 23:24:31.987] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/893804baf0ca3e9c8686f973e3846242
+[29Nov2026 23:24:31.987] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/893804baf0ca3e9c8686f973e3846242
+[29Nov2026 23:24:31.987] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/73ca2b3fecb833f19a37fa383fd73c52
+[29Nov2026 23:24:31.988] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/73ca2b3fecb833f19a37fa383fd73c52
+[29Nov2026 23:24:31.988] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/a5bb533d09793128bd42a1ea819744a8
+[29Nov2026 23:24:31.988] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/a5bb533d09793128bd42a1ea819744a8
+[29Nov2026 23:24:31.988] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/01aea357875d3b6e9b3c5b46f8624a22
+[29Nov2026 23:24:31.988] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/01aea357875d3b6e9b3c5b46f8624a22
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/2a4815ddfd31312cafa545eaf659351a
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/2a4815ddfd31312cafa545eaf659351a
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/dabb5b6c30c7340fa655e3f6327f74dd
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/dabb5b6c30c7340fa655e3f6327f74dd
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/11b13a86b4513d0eb6e7f9eb029a14ed
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/11b13a86b4513d0eb6e7f9eb029a14ed
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/62d2735a731f3a42a724994dbbe7c39d
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/62d2735a731f3a42a724994dbbe7c39d
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/b998fc3850fc36219e22c58fd0d562fe
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/b998fc3850fc36219e22c58fd0d562fe
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/2afa62329f363192aa5ce38137c7a765
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/2afa62329f363192aa5ce38137c7a765
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/78b5f986765e30b1a069c4c96d89d62a
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/78b5f986765e30b1a069c4c96d89d62a
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/868559c19ec934bebb21fb91fb085312
+[29Nov2026 23:24:31.989] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/868559c19ec934bebb21fb91fb085312
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/d1bbd210201235c08fe35dad72aa33da
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/d1bbd210201235c08fe35dad72aa33da
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/4e901bcc05483b8eaa947d37b32f942d
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/4e901bcc05483b8eaa947d37b32f942d
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/67bd24b7ef3d32c198fdcd6fb99f62ce
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/67bd24b7ef3d32c198fdcd6fb99f62ce
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/005ee3768ad0376c8285daff5e970432
+[29Nov2026 23:24:31.990] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/005ee3768ad0376c8285daff5e970432
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/130f1ee9bbd836f6bd592fe1a02f182d
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/130f1ee9bbd836f6bd592fe1a02f182d
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/3258811c03dd33a38eacd181a4b39cd6
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/3258811c03dd33a38eacd181a4b39cd6
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/328fa67f635c3b95b1e98f5604c2bfb4
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/328fa67f635c3b95b1e98f5604c2bfb4
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/6395e131026f3465804a97ffd8627488
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/6395e131026f3465804a97ffd8627488
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id powergrid:main/149a90a9225c3521b0df347c19ae2fac
+[29Nov2026 23:24:31.991] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id powergrid:main/149a90a9225c3521b0df347c19ae2fac
+[29Nov2026 23:24:32.094] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.AttributeFilterMenuMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.filter.AttributeFilterMenu
+[29Nov2026 23:24:32.115] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.StockKeeperCategoryMenuMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.stockTicker.StockKeeperCategoryMenu
+[29Nov2026 23:24:32.130] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.PackagePortBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.packagePort.PackagePortBlockEntity
+[29Nov2026 23:24:32.162] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SchematicannonBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity
+[29Nov2026 23:24:32.173] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SchematicTableBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.schematics.table.SchematicTableBlockEntity
+[29Nov2026 23:24:32.173] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.SchematicTableBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.schematics.table.SchematicTableBlockEntity
+[29Nov2026 23:24:32.192] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.handle_rotation.HandCrankBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.crank.HandCrankBlockEntity
+[29Nov2026 23:24:32.218] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.handle_rotation.ValveHandleBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.crank.ValveHandleBlockEntity
+[29Nov2026 23:24:32.234] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ChainConveyorBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.chainConveyor.ChainConveyorBlockEntity
+[29Nov2026 23:24:32.243] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SmartFluidPipeBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.fluids.pipes.SmartFluidPipeBlockEntity
+[29Nov2026 23:24:32.264] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.BeltBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.belt.BeltBlockEntity
+[29Nov2026 23:24:32.270] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ChuteBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.chute.ChuteBlockEntity
+[29Nov2026 23:24:32.270] [modloading-worker-0/INFO] [mixin/]: Mixing ChuteBlockEntityMixin from powergrid.mixins.json into com.simibubi.create.content.logistics.chute.ChuteBlockEntity
+[29Nov2026 23:24:32.285] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SmartChuteBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.chute.SmartChuteBlockEntity
+[29Nov2026 23:24:32.303] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ArmBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.mechanicalArm.ArmBlockEntity
+[29Nov2026 23:24:32.304] [modloading-worker-0/INFO] [mixin/]: Mixing ArmBlockEntityMixin from powergrid.mixins.json into com.simibubi.create.content.kinetics.mechanicalArm.ArmBlockEntity
+[29Nov2026 23:24:32.304] [modloading-worker-0/INFO] [mixin/]: Renaming synthetic method lambda$powerGrid$tickLockCircuitOnBelt$0(Lorg/apache/commons/lang3/mutable/MutableBoolean;Lcom/simibubi/create/content/kinetics/belt/transport/TransportedItemStack;)Lcom/simibubi/create/content/kinetics/belt/behaviour/TransportedItemStackHandlerBehaviour$TransportedResult; to mdb0cf55$lambda$powerGrid$tickLockCircuitOnBelt$0$0 in powergrid.mixins.json:ArmBlockEntityMixin
+[29Nov2026 23:24:32.325] [modloading-worker-0/INFO] [mixin/]: Mixing accessor.AgeableListModelAccessor from create.mixins.json into net.minecraft.client.model.AgeableListModel
+[29Nov2026 23:24:32.337] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ItemHatchBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.itemHatch.ItemHatchBlockEntity
+[29Nov2026 23:24:32.342] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.PackagerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.packager.PackagerBlockEntity
+[29Nov2026 23:24:32.357] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.dupes.PostboxBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.packagePort.postbox.PostboxBlockEntity
+[29Nov2026 23:24:32.379] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.StockTickerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.stockTicker.StockTickerBlockEntity
+[29Nov2026 23:24:32.414] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ContraptionControlsBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.actors.contraptionControls.ContraptionControlsBlockEntity
+[29Nov2026 23:24:32.423] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.SawBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.saw.SawBlockEntity
+[29Nov2026 23:24:32.455] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.MillstoneBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.millstone.MillstoneBlockEntity
+[29Nov2026 23:24:32.463] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.CrushingWheelControllerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.crusher.CrushingWheelControllerBlockEntity
+[29Nov2026 23:24:32.483] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.MechanicalMixerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.mixer.MechanicalMixerBlockEntity
+[29Nov2026 23:24:32.484] [modloading-worker-0/INFO] [mixin/]: Mixing tweaks.MechanicalMixerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.mixer.MechanicalMixerBlockEntity
+[29Nov2026 23:24:32.514] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.DeployerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.kinetics.deployer.DeployerBlockEntity
+[29Nov2026 23:24:32.540] [modloading-worker-0/INFO] [mixin/]: Mixing optimization.InvManipulationBehaviourMixin from mixins.create_repair.json into com.simibubi.create.foundation.blockEntity.behaviour.inventory.InvManipulationBehaviour
+[29Nov2026 23:24:32.587] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.ThresholdSwitchBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.redstone.thresholdSwitch.ThresholdSwitchBlockEntity
+[29Nov2026 23:24:32.592] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.CreativeCrateBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.crate.CreativeCrateBlockEntity
+[29Nov2026 23:24:32.598] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.DepotBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.depot.DepotBlockEntity
+[29Nov2026 23:24:32.603] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.farlands_ejector.EjectorBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.depot.EjectorBlockEntity
+[29Nov2026 23:24:32.622] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.FunnelBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.funnel.FunnelBlockEntity
+[29Nov2026 23:24:32.622] [modloading-worker-0/INFO] [mixin/]: Mixing optimization.FunnelBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.logistics.funnel.FunnelBlockEntity
+[29Nov2026 23:24:32.676] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.LecternControllerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.redstone.link.controller.LecternControllerBlockEntity
+[29Nov2026 23:24:32.678] [modloading-worker-0/INFO] [mixin/]: Mixing crash_fixes.LecternControllerBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.redstone.link.controller.LecternControllerBlockEntity
+[29Nov2026 23:24:32.715] [modloading-worker-0/INFO] [mixin/]: Mixing crash_fixes.StationBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.trains.station.StationBlockEntity
+[29Nov2026 23:24:32.739] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.TrackNodeLocationMixin from mixins.create_repair.json into com.simibubi.create.content.trains.graph.TrackNodeLocation
+[29Nov2026 23:24:32.751] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.CopycatBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.decoration.copycat.CopycatBlockEntity
+[29Nov2026 23:24:32.760] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.clearable.TrackObserverBlockEntityMixin from mixins.create_repair.json into com.simibubi.create.content.trains.observer.TrackObserverBlockEntity
+[29Nov2026 23:24:32.810] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.BlockEntityConfigurationPacketMixin from mixins.create_repair.json into com.simibubi.create.foundation.networking.BlockEntityConfigurationPacket
+[29Nov2026 23:24:32.846] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.TrainRelocationPacketMixin from mixins.create_repair.json into com.simibubi.create.content.trains.entity.TrainRelocationPacket
+[29Nov2026 23:24:32.862] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.ControlsInputPacketMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.actors.trainControls.ControlsInputPacket
+[29Nov2026 23:24:32.875] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.CurvedTrackDestroyPacketMixin from mixins.create_repair.json into com.simibubi.create.content.trains.track.CurvedTrackDestroyPacket
+[29Nov2026 23:24:32.893] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.SuperGlueSelectionPacketMixin from mixins.create_repair.json into com.simibubi.create.content.contraptions.glue.SuperGlueSelectionPacket
+[29Nov2026 23:24:32.923] [modloading-worker-0/INFO] [mixin/]: Mixing bug_fixes.interaction_range.ClipboardEditPacketMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.clipboard.ClipboardEditPacket
+[29Nov2026 23:24:33.013] [modloading-worker-0/INFO] [mixin/]: Mixing crash_fixes.CTrainsMixin from mixins.create_repair.json into com.simibubi.create.infrastructure.config.CTrains
+[29Nov2026 23:24:33.102] [modloading-worker-0/INFO] [mixin/]: Mixing ValueSettingsScreenMixin from powergrid.client.mixins.json into com.simibubi.create.foundation.blockEntity.behaviour.ValueSettingsScreen
+[29Nov2026 23:24:33.298] [modloading-worker-0/INFO] [mixin/]: Mixing client.MixinCommandSourceStack from architectury.mixins.json into net.minecraft.commands.CommandSourceStack
+[29Nov2026 23:24:33.371] [main/INFO] [GregTechCEu/]: GTCEu common proxy init!
+[29Nov2026 23:24:33.473] [main/INFO] [GregTechCEu/]: Registering material registries
+[29Nov2026 23:24:33.474] [main/INFO] [GregTechCEu/]: Registering GTCEu Materials
+[29Nov2026 23:24:33.719] [main/INFO] [GregTechCEu/]: Registering addon Materials
+[29Nov2026 23:24:34.581] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:lava
+[29Nov2026 23:24:34.585] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:water
+[29Nov2026 23:24:34.592] [main/WARN] [GregTechCEu/]: FluidStorageKey{gtceu:liquid} already has an associated fluid for material gtceu:milk
+[29Nov2026 23:24:34.692] [main/INFO] [mixin/]: Mixing forge.StrictNBTIngredientAccessor from gtceu.mixins.json into net.minecraftforge.common.crafting.StrictNBTIngredient
+[29Nov2026 23:24:36.576] [main/INFO] [GregTechCEu/]: Registering KeyBinds
+[29Nov2026 23:24:36.590] [main/WARN] [net.minecraftforge.fml.DeferredWorkQueue/LOADING]: Mod 'gtceu' took 3.219 s to run a deferred task.
+[29Nov2026 23:24:36.678] [main/INFO] [mixin/]: Mixing ArmInteractionPointMixin from powergrid-forge.mixins.json into com.simibubi.create.content.kinetics.mechanicalArm.ArmInteractionPoint
+[29Nov2026 23:24:36.680] [main/INFO] [mixin/]: Renaming synthetic method lambda$powerGrid$handleBelt$0(Lorg/apache/commons/lang3/mutable/MutableBoolean;Lnet/minecraft/world/item/ItemStack;Lorg/apache/commons/lang3/mutable/MutableBoolean;ZLcom/simibubi/create/content/kinetics/belt/behaviour/TransportedItemStackHandlerBehaviour;Lcom/simibubi/create/content/kinetics/belt/transport/TransportedItemStack;)Lcom/simibubi/create/content/kinetics/belt/behaviour/TransportedItemStackHandlerBehaviour$TransportedResult; to mdb0cf55$lambda$powerGrid$handleBelt$0$0 in powergrid-forge.mixins.json:ArmInteractionPointMixin
+[29Nov2026 23:24:37.156] [main/INFO] [mixin/]: Mixing client.bug_fixes.CopycatModelMixin from mixins.create_repair.json into com.simibubi.create.content.decoration.copycat.CopycatModel
+[29Nov2026 23:24:40.766] [main/INFO] [mixin/]: Mixing client.HumanoidModelMixin from create.mixins.json into net.minecraft.client.model.HumanoidModel
+[29Nov2026 23:24:40.787] [main/INFO] [mixin/]: Mixing accessor.ItemModelGeneratorsAccessor from create.mixins.json into net.minecraft.data.models.ItemModelGenerators
+[29Nov2026 23:24:40.787] [main/INFO] [mixin/]: Renaming @Accessor method create$getGENERATED_TRIM_MODELS()Ljava/util/List; to create$getGENERATED_TRIM_MODELS_$md$b0cf55$0 in create.mixins.json:accessor.ItemModelGeneratorsAccessor
+[29Nov2026 23:24:41.566] [main/INFO] [mixin/]: Mixing client.bug_fixes.ScheduleScreenMixin from mixins.create_repair.json into com.simibubi.create.content.trains.schedule.ScheduleScreen
+[29Nov2026 23:24:41.653] [main/INFO] [mixin/]: Mixing forge.PartialNBTIngredientAccessor from gtceu.mixins.json into net.minecraftforge.common.crafting.PartialNBTIngredient
+[29Nov2026 23:24:41.662] [main/INFO] [mixin/]: Mixing forge.IntersectionIngredientAccessor from gtceu.mixins.json into net.minecraftforge.common.crafting.IntersectionIngredient
+[29Nov2026 23:24:41.924] [main/INFO] [mixin/]: Mixing accessor.ToolboxInventoryAccessor from mixins.create_repair.json into com.simibubi.create.content.equipment.toolbox.ToolboxInventory
+[29Nov2026 23:24:41.928] [main/INFO] [mixin/]: Mixing bug_fixes.dupes.voiding.ToolboxInventoryMixin from mixins.create_repair.json into com.simibubi.create.content.equipment.toolbox.ToolboxInventory
+[29Nov2026 23:24:41.940] [main/INFO] [mixin/]: Mixing bug_fixes.lost_capabilities.ItemSlotsMixin from mixins.create_repair.json into com.simibubi.create.foundation.item.ItemSlots
+[29Nov2026 23:24:42.123] [Worker-Main-1/INFO] [mixin/]: Mixing WorldPresetsMixin from tfc.mixins.json into net.minecraft.world.level.levelgen.presets.WorldPresets
+[29Nov2026 23:24:42.141] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/sceni/Desktop/mcmod/grugtogregcore/build/fg_cache/net/minecraftforge/forge/1.20.1-47.4.13_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.13_mapped_parchment_2023.09.03-1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[29Nov2026 23:24:42.142] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/sceni/Desktop/mcmod/grugtogregcore/build/fg_cache/net/minecraftforge/forge/1.20.1-47.4.13_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.13_mapped_parchment_2023.09.03-1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[29Nov2026 23:24:42.152] [Worker-Main-1/INFO] [mixin/]: Mixing ServerChunkProviderMixin from gtceu.mixins.json into net.minecraft.server.level.ServerChunkCache
+[29Nov2026 23:24:42.173] [Worker-Main-1/INFO] [mixin/]: Mixing MapItemSavedDataMixin from create.mixins.json into net.minecraft.world.level.saveddata.maps.MapItemSavedData
+[29Nov2026 23:24:42.251] [main/INFO] [mixin/]: Mixing TagManagerMixin from gtceu.mixins.json into net.minecraft.tags.TagManager
+[29Nov2026 23:24:42.560] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registrate Provider for grugtogreg [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider, Component Item Mapping, Wire Item Mapping]
+[29Nov2026 23:24:42.579] [main/INFO] [mixin/]: Mixing LootPoolAccessor from gtceu.mixins.json into net.minecraft.world.level.storage.loot.LootPool
+[29Nov2026 23:24:42.658] [main/INFO] [mixin/]: Mixing MixinLootDataManager from architectury.mixins.json into net.minecraft.world.level.storage.loot.LootDataManager
+[29Nov2026 23:24:42.659] [main/INFO] [mixin/]: Mixing LootDataManagerMixin from gtceu.mixins.json into net.minecraft.world.level.storage.loot.LootDataManager
+[29Nov2026 23:24:42.704] [main/INFO] [mixin/]: Mixing forge.ConfiguredModelListAccessor from gtceu.mixins.json into net.minecraftforge.client.model.generators.BlockStateProvider$ConfiguredModelList

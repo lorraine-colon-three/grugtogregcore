@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "grugtogreg:block/lead-acid_battery"
+    }
+  }
+}
