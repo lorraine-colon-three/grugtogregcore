@@ -56,6 +56,9 @@ public class GtGBlocks {
 			.register();*/
 	// yeah i dont have a clue what im doing anymore
 
+	// I'd prefer if the button mushroom item placed the mushroom at age 0, rather than 1.
+	// I could also maybe just make it so all mushrooms by default place an age 0 block
+	// and the portobello item can place an age 1 mushroom.
 	public static final BlockEntry<MushroomBlock> BUTTON = REGISTRATE
 			.block("mushroom/button", (props) -> GtGMushrooms.BUTTON.mushroom)
 			.lang("Button Mushroom")

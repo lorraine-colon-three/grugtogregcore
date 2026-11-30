@@ -19,6 +19,13 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 
 import java.util.Iterator;
 
+/*
+	I would like to rework the mushroom block classes to use my own abstract MushroomBlock.
+	Another thing for specifically ground mushrooms I'd like to do is adding some way to control
+	what blocks they can grow on or prefer to grow on (i.e. they have a higher chance to grow
+	on the specified blocks than others). There could also be some universal mushroom-growing
+	blocks that all mushrooms spread faster on/to.
+*/
 public class GroundMushroom extends MushroomBlock {
 	protected final boolean prefersDark;
 	final int spreadChance;
