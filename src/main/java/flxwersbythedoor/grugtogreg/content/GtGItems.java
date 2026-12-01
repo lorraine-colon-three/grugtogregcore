@@ -1,26 +1,16 @@
 package flxwersbythedoor.grugtogreg.content;
 
-import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.chemical.material.ItemMaterialData;
 import com.gregtechceu.gtceu.api.data.chemical.material.stack.ItemMaterialInfo;
-import com.gregtechceu.gtceu.api.item.component.ElectricStats;
 import com.gregtechceu.gtceu.api.item.component.IItemComponent;
 import com.tterrag.registrate.util.entry.ItemEntry;
 
 import com.gregtechceu.gtceu.api.item.ComponentItem;
 import flxwersbythedoor.grugtogreg.batteries.VoltedElectricStats;
-import flxwersbythedoor.grugtogreg.content.crop.mushroom.GroundMushroom;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.ItemLike;
 import com.tterrag.registrate.util.nullness.NonNullConsumer;
-import net.minecraft.world.level.block.Block;
-import net.minecraftforge.registries.DeferredRegister;
-import org.patryk3211.powergrid.electricity.battery.SimpleBatterySpec;
 
-import static flxwersbythedoor.grugtogreg.GrugToGreg.MODID;
 import static flxwersbythedoor.grugtogreg.GrugToGreg.REGISTRATE;
 
 @SuppressWarnings("unused")

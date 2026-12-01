@@ -6,27 +6,14 @@ import flxwersbythedoor.grugtogreg.batteries.LeadAcidBattery;
 import flxwersbythedoor.grugtogreg.content.crop.grape.DeadGrapeBlock;
 import flxwersbythedoor.grugtogreg.content.crop.mushroom.GroundMushroom;
 import flxwersbythedoor.grugtogreg.content.crop.mushroom.GtGMushrooms;
+import flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock;
 import net.dries007.tfc.common.blocks.ExtendedProperties;
-import net.dries007.tfc.util.Helpers;
-import net.dries007.tfc.util.registry.RegistrationHelpers;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.MushroomBlock;
 import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.RegistryObject;
 import org.patryk3211.powergrid.collections.ModdedDisplaySources;
 import org.patryk3211.powergrid.electricity.battery.SimpleBatterySpec;
 
-import java.util.Map;
-import java.util.function.Supplier;
-
-import static flxwersbythedoor.grugtogreg.GrugToGreg.MODID;
 import static flxwersbythedoor.grugtogreg.GrugToGreg.REGISTRATE;
 
 public class GtGBlocks {
@@ -62,18 +49,21 @@ public class GtGBlocks {
 	public static final BlockEntry<MushroomBlock> BUTTON = REGISTRATE
 			.block("mushroom/button", (props) -> GtGMushrooms.BUTTON.mushroom)
 			.lang("Button Mushroom")
-			.item().defaultModel().build()
+			.simpleItem()
 			.register();
 	public static final BlockEntry<MushroomBlock> FLY_AGARIC = REGISTRATE
 			.block("mushroom/fly_agaric", (props) -> GtGMushrooms.FLY_AGARIC.mushroom)
 			.lang("Fly Agaric Mushroom")
 			.simpleItem()
 			.register();
-
-	/*public static final Map<GtGMushrooms, RegistryObject<Block>> MUSHROOMS = Helpers.mapOfKeys(GtGMushrooms.class, type ->
-		register("mushroom/" + type.name(), () -> type.mushroom));*/
+	public static final BlockEntry<MushroomBlock> INDIGO_MILKCAP = REGISTRATE
+			.block("mushroom/indigo_milkcap", (props) -> GtGMushrooms.INDIGO_MILKCAP.mushroom)
+			.lang("Indigo Milkcap Mushroom")
+			.simpleItem()
+			.register();
 
 	public static void init() {};
+
 	/*
 	private static <T extends Block> RegistryObject<T> register(String name, Supplier<T> supp) {
 		return RegistrationHelpers.registerBlock(GtGBlocks.BLOCKS, GtGItems.ITEMS, name, supp, block -> new BlockItem(block, new Item.Properties()));
