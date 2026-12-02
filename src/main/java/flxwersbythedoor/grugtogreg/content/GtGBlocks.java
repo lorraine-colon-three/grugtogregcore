@@ -47,18 +47,22 @@ public class GtGBlocks {
 	// I could also maybe just make it so all mushrooms by default place an age 0 block
 	// and the portobello item can place an age 1 mushroom.
 	public static final BlockEntry<MushroomBlock> BUTTON = REGISTRATE
-			.block("mushroom/button", (props) -> GtGMushrooms.BUTTON.mushroom)
+			.block("mushroom/button", p -> GtGMushrooms.BUTTON.mushroom)
 			.lang("Button Mushroom")
 			.simpleItem()
 			.register();
 	public static final BlockEntry<MushroomBlock> FLY_AGARIC = REGISTRATE
-			.block("mushroom/fly_agaric", (props) -> GtGMushrooms.FLY_AGARIC.mushroom)
+			.block("mushroom/fly_agaric", p -> GtGMushrooms.FLY_AGARIC.mushroom)
 			.lang("Fly Agaric Mushroom")
 			.simpleItem()
 			.register();
 	public static final BlockEntry<MushroomBlock> INDIGO_MILKCAP = REGISTRATE
-			.block("mushroom/indigo_milkcap", (props) -> GtGMushrooms.INDIGO_MILKCAP.mushroom)
+			.block("mushroom/indigo_milkcap", p -> GtGMushrooms.INDIGO_MILKCAP.mushroom)
 			.lang("Indigo Milkcap Mushroom")
+			.simpleItem()
+			.register();
+	public static final BlockEntry<MushroomBlock> POLYPORE = REGISTRATE
+			.block("mushroom/polypore", p -> GtGMushrooms.POLYPORE.mushroom)
 			.simpleItem()
 			.register();
 

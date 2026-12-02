@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"facing=north": {"model": "grugtogreg:block/mushroom/polypore/1"},
+		"facing=east": {"model": "grugtogreg:block/mushroom/polypore/1", "y": 90},
+		"facing=south": {"model": "grugtogreg:block/mushroom/polypore/1", "y": 180},
+		"facing=west": {"model": "grugtogreg:block/mushroom/polypore/1", "y": 270}
+	}
+}

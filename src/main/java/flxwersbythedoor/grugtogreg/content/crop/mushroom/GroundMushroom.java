@@ -4,13 +4,16 @@ import net.dries007.tfc.common.blocks.ExtendedProperties;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraftforge.registries.tags.ITag;
 import org.joml.Vector2i;
 
 /*
@@ -24,7 +27,7 @@ public class GroundMushroom extends MushroomBlock {
 
 	public static final IntegerProperty AGE = BlockStateProperties.AGE_2;
 
-	public GroundMushroom(ExtendedProperties pProperties, boolean prefersDark, int maxLight, int spreadChance, int grow, int die, Vector2i spreadArea) {
+	public GroundMushroom(ExtendedProperties pProperties, boolean prefersDark, int maxLight, int spreadChance, int grow, int die, Vector2i spreadArea, TagKey<Block> supportTag) {
 		super(
 				pProperties,
 				grow,
@@ -32,11 +35,15 @@ public class GroundMushroom extends MushroomBlock {
 				prefersDark,
 				maxLight,
 				spreadChance,
-				spreadArea
+				spreadArea,
+				supportTag
 		);
 		this.registerDefaultState(this.stateDefinition.any().setValue(AGE, 0));
 	}
 
+	public GroundMushroom(ExtendedProperties ep, boolean pd, int ml, int sc, int g, int d, Vector2i sa) {
+		this(ep, pd, ml, sc, g, d, sa, null);
+	}
 	public GroundMushroom(boolean pd, int ml, int sc, int g, int d, Vector2i sa) {
 		this(defaultProps, pd, ml, sc, g, d, sa);
 	}

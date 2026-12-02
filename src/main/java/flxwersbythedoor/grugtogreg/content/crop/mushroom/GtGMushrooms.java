@@ -1,5 +1,6 @@
 package flxwersbythedoor.grugtogreg.content.crop.mushroom;
 
+import net.minecraft.tags.BlockTags;
 import org.joml.Vector2i;
 
 import static flxwersbythedoor.grugtogreg.content.crop.mushroom.GroundMushroom.defaultProps;
@@ -14,11 +15,11 @@ public enum GtGMushrooms {
 	// DESTROYING_ANGEL(new GroundMushroom(true, 13, 1, 3, 4, new Vector2i(1, 1))),
 	// SHIITAKE(new GroundMushroom()),
 	// GIANT_PUFFBALL(new GroundMushroom(4, 16, 12, new Vector2i(2, 1))), // will have a 3d model
-	INDIGO_MILKCAP(new GroundMushroom(3, 2, 3, new Vector2i(1, 1))) // honestly only adding this cause of the novelty
+	INDIGO_MILKCAP(new GroundMushroom(3, 2, 3, new Vector2i(1, 1))), // honestly only adding this cause of the novelty
 	//TRUFFLE(), // truffles should be a new type of mushroom that is a soil block
 	//CHICKEN(), // chicken of the woods; also will need its own mushroom class for growing on the side of trees
+	POLYPORE(new WallMushroom(3, 4, false, -1, 1, new Vector2i(1, 2), BlockTags.LOGS)), // beefsteak polypore
 	//CONK(), // artist's conk; rework of the tfc artist's conk
-	//POLYPORE(), // beefsteak polypore
 	//OYSTER(),
 	;
 
