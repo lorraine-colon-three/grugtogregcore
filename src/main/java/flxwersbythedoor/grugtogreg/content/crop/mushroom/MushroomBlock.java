@@ -29,22 +29,62 @@ public abstract class MushroomBlock extends TFCBushBlock {
   protected static final VoxelShape SHAPE = Block.box(5.0, 0.0, 5.0, 11.0, 6.0, 11.0);
 
   protected final int spreadChance;
-  protected final Vector2i spreadArea; // Horizontal and vertical radii of the spread area, NOT the exact size.
+  /**
+  * A {@link org.joml.Vector2i} that defines the horizontal and vertical radii of the mushroom's spread area.
+  * Unless {@link flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock.checkOffset} is specified, this is used when both checking and placing.
+  */
+  protected final Vector2i spreadArea;
+  /**
+  * This {@link org.joml.Vector2i}, if specified, is added to {@link flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock.spreadArea} while checking nearby mushrooms.
+  */
+  protected final Vector2i checkOffset;
   
-  protected final int grow; // Mushrooms may grow if there are this many or fewer mushrooms in the area.
-  protected final int die; // Mushrooms die if there are this many or more mushrooms in the area.
-  protected final boolean prefersDark; // Whether or not light levels affect mushroom spreading.
-  protected final int maxLight; // The max light level allowed for a mushroom to survive/propagate.
+  /**
+  * Mushrooms may grow if there are this many or fewer mushrooms in the area.
+  */
+  protected final int grow;
+  /**
+  * Mushrooms die if there are this many or more mushrooms in the area.
+  */
+  protected final int die;
+  /**
+  * Whether or not light levels affect mushroom spreading.
+  */
+  protected final boolean prefersDark;
+  /**
+  * The max light level allowed for a mushroom to survive/propagate.
+  */
+  protected final int maxLight;
 
+  /**
+  * If a support tag is specified, then the mushroom can only survive on entries of that tag.
+  */
   @Nullable
   protected final TagKey<Block> supportTag;
+  /**
+  * Mushrooms with a climate range will only spread if in the given range.
+  */
+  @Nullable
+  protected final ClimateRange climate;
 
   public static final IntegerProperty AGE = BlockStateProperties.AGE_2;
 
   protected static final ExtendedProperties defaultProps = ExtendedProperties.of(Properties.copy(Blocks.BROWN_MUSHROOM)).sound(SoundType.FUNGUS);
 
-  // I'm tempted to make a MushroomBehavior class that uses builders or whatever instead of everything going straight to the constructor.
-  protected MushroomBlock(ExtendedProperties pProperties, int grow, int die, boolean prefersDark, int maxLight, int spreadChance, Vector2i spreadArea, TagKey<Block> supportTag) {
+  /**
+  * The default constructor for {@Link}
+  */
+  @Deprecated
+  protected MushroomBlock(
+    ExtendedProperties pProperties,
+    int grow,
+    int die,
+    boolean prefersDark,
+    int maxLight,
+    int spreadChance,
+    Vector2i spreadArea,
+    TagKey<Block> supportTag
+  ) {
     super(pProperties);
     this.grow = grow;
     this.die = die;
@@ -54,8 +94,13 @@ public abstract class MushroomBlock extends TFCBushBlock {
     this.spreadArea = spreadArea;
     this.supportTag = supportTag;
   }
+  @Deprecated
   protected MushroomBlock(ExtendedProperties pProperties, int grow, int die, int spreadChance, Vector2i spreadArea) {
     this(pProperties, grow, die, false, -1, spreadChance, spreadArea, null);
+  }
+
+  protected MushroomBlock(Builder builder) {
+    this();
   }
 
   @Override
@@ -135,5 +180,9 @@ public abstract class MushroomBlock extends TFCBushBlock {
   @Override
   protected boolean mayPlaceOn(BlockState pState, BlockGetter pLevel, BlockPos pPos) {
     return pState.isSolidRender(pLevel, pPos) && ((supportTag != null) ? pState.is(supportTag) : true);
+  }
+
+  protected static class Builder {
+    
   }
 }
