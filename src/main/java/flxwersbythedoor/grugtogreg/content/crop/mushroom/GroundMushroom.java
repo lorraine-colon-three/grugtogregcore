@@ -17,7 +17,6 @@ import net.minecraftforge.registries.tags.ITag;
 import org.joml.Vector2i;
 
 /*
-	making my own abstract broke it :/
 	Another thing for specifically ground mushrooms I'd like to do is adding some way to control
 	what blocks they can grow on or prefer to grow on (i.e. they have a higher chance to grow
 	on the specified blocks than others). There could also be some universal mushroom-growing
