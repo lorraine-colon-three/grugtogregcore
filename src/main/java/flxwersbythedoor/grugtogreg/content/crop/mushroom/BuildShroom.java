@@ -76,11 +76,11 @@ public class BuildShroom<T extends MushroomBlock> {
 	}
 
 	public GroundMushroom buildGround() {
-		return this.MushroomBuilders.GROUND.apply();
+		return this.MushroomBuilders.GROUND.get();
 	}
 
 	public WallMushroom buildWall() {
-		return this.MushroomBuilders.WALL.apply();
+		return this.MushroomBuilders.WALL.get();
 	}
 
 	protected enum MushroomBuilders {
@@ -90,7 +90,7 @@ public class BuildShroom<T extends MushroomBlock> {
 
 		private final Supplier<? extends MushroomBlock> supp;
 		
-		private MushroomBuilders(UnaryOperator<? extends MushroomBlock> supp) {
+		private MushroomBuilders(Supplier<? extends MushroomBlock> supp) {
 			this.supp = supp;
 		}
 	}
