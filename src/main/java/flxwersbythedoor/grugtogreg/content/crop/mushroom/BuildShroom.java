@@ -9,8 +9,6 @@ import org.joml.Vector2i;
 import javax.annotation.Nullable;
 
 public class BuildShroom<T extends MushroomBlock> {
-	private final BuildShroom<T> BUILDER = this;
-
 	private ExtendedProperties properties = T.defaultProps;
 
 	private int spreadChance = 3;
@@ -77,39 +75,23 @@ public class BuildShroom<T extends MushroomBlock> {
 		return BUILDER;
 	}
 
-	protected static class BuildGroundMushroom extends BuildShroom<GroundMushroom> {
-		private final BuildGroundMushroom BUILDER = this;
-		private ExtendedProperties properties;
-		private int spreadChance;
-		private Vector2i spreadArea;
-		private Vector2i checkOffset;
-		private int grow;
-		private int die;
-		private boolean prefersDark;
-		private int maxLight;
-		@Nullable private TagKey<Block> supportTag;
-		@Nullable private ClimateRange climate;
-
-		protected BuildShroom<> GroundMushroom build() {
-			return new GroundMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
-		}
+	public GroundMushroom buildGround() {
+		return this.MushroomBuilders.GROUND.apply();
 	}
 
-	protected static class BuildWallMushroom extends BuildShroom<WallMushroom> {
-		private final BuildWallMushroom BUILDER = this;
-		private ExtendedProperties properties;
-		private int spreadChance;
-		private Vector2i spreadArea;
-		private Vector2i checkOffset;
-		private int grow;
-		private int die;
-		private boolean prefersDark;
-		private int maxLight;
-		@Nullable private TagKey<Block> supportTag;
-		@Nullable private ClimateRange climate;
+	public WallMushroom buildWall() {
+		return this.MushroomBuilders.WALL.apply();
+	}
 
-		protected WallMushroom build() {
-			return new WallMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
+	protected enum MushroomBuilders {
+		GROUND(() -> new GroundMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate)),
+		WALL(() -> new WallMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate))
+		;
+
+		private final Supplier<? extends MushroomBlock> supp;
+		
+		private MushroomBuilders(UnaryOperator<? extends MushroomBlock> supp) {
+			this.supp = supp;
 		}
 	}
 }
