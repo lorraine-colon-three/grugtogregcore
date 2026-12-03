@@ -8,7 +8,11 @@ import static flxwersbythedoor.grugtogreg.content.crop.mushroom.GroundMushroom.d
 public enum GtGMushrooms {
 	// these values are kinda arbitrary so i want to sometime go through and touch them up to be more in-line with reality (as much as they can be)
 	// most will probably just have the minimal amount of params as a placeholder
-	BUTTON(new GroundMushroom(true, 15, 1, 3, 4, new Vector2i(1,1))),
+	//BUTTON(new GroundMushroom(true, 15, 1, 3, 4, new Vector2i(1,1))),
+	BUTTON(GroundMushroom.create()
+			.rule(3, 4)
+			.scotophilic(15)
+			.build()),
 	FLY_AGARIC(new GroundMushroom(3, 4, 4, new Vector2i(2, 1))),
 	// MOREL(new GroundMushroom(5, 9, 7, new Vector2i(3, 1))),
 	// CHANTERELLE(new GroundMushroom()),

@@ -1,6 +1,7 @@
 package flxwersbythedoor.grugtogreg.content.crop.mushroom;
 
 import net.dries007.tfc.common.blocks.ExtendedProperties;
+import net.dries007.tfc.util.climate.ClimateRange;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
@@ -13,7 +14,6 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.minecraftforge.registries.tags.ITag;
 import org.joml.Vector2i;
 
 /*
@@ -26,31 +26,19 @@ public class GroundMushroom extends MushroomBlock {
 
 	public static final IntegerProperty AGE = BlockStateProperties.AGE_2;
 
-	public GroundMushroom(ExtendedProperties pProperties, boolean prefersDark, int maxLight, int spreadChance, int grow, int die, Vector2i spreadArea, TagKey<Block> supportTag) {
-		super(
-				pProperties,
-				grow,
-				die,
-				prefersDark,
-				maxLight,
-				spreadChance,
-				spreadArea,
-				supportTag
-		);
-		this.registerDefaultState(this.stateDefinition.any().setValue(AGE, 0));
-	}
-
-	public GroundMushroom(ExtendedProperties ep, boolean pd, int ml, int sc, int g, int d, Vector2i sa) {
-		this(ep, pd, ml, sc, g, d, sa, null);
-	}
-	public GroundMushroom(boolean pd, int ml, int sc, int g, int d, Vector2i sa) {
-		this(defaultProps, pd, ml, sc, g, d, sa);
-	}
-	public GroundMushroom(ExtendedProperties p, int sc, int g, int d, Vector2i sa) {
-		this(p, false, -1, sc, g, d, sa);
-	}
-	public GroundMushroom(int sc, int g, int d, Vector2i sa) {
-		this(defaultProps, sc, g, d, sa);
+	protected GroundMushroom(
+			ExtendedProperties pProperties,
+			int grow,
+			int die,
+			boolean prefersDark,
+			int maxLight,
+			int spreadChance,
+			Vector2i spreadArea,
+			Vector2i checkOffset,
+			TagKey<Block> supportTag,
+			ClimateRange climate
+	) {
+		super(pProperties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
 	}
 
 	@Override
@@ -69,5 +57,9 @@ public class GroundMushroom extends MushroomBlock {
 
 	public VoxelShape getShape(BlockState pState, BlockGetter pLevel, BlockPos pPos, CollisionContext pContext) {
 		return super.getShape(pState, pLevel, pPos, pContext);
+	}
+
+	protected static BuildShroom.BuildGroundMushroom create() {
+		return new BuildShroom.BuildGroundMushroom();
 	}
 }

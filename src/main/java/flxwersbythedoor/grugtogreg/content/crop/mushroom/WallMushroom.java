@@ -1,6 +1,7 @@
 package flxwersbythedoor.grugtogreg.content.crop.mushroom;
 
 import net.dries007.tfc.common.blocks.ExtendedProperties;
+import net.dries007.tfc.util.climate.ClimateRange;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -31,18 +32,20 @@ public class WallMushroom extends MushroomBlock {
 			Direction.SOUTH, Block.box(4.0, 4.0, 0.0, 12.0, 12.0, 8.0)
 	);
 
-	protected WallMushroom(ExtendedProperties pProperties, int grow, int die, boolean prefersDark, int maxLight, int spreadChance, Vector2i spreadArea, TagKey<Block> supportTag) {
-		super(pProperties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, supportTag);
+	protected WallMushroom(
+			ExtendedProperties pProperties,
+			int grow,
+			int die,
+			boolean prefersDark,
+			int maxLight,
+			int spreadChance,
+			Vector2i spreadArea,
+			Vector2i checkOffset,
+			TagKey<Block> supportTag,
+			ClimateRange climate
+	) {
+		super(pProperties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
-	}
-	protected WallMushroom(int grow, int die, boolean prefersDark, int maxLight, int spreadChance, Vector2i spreadArea, TagKey<Block> supportTag) {
-		super(defaultProps, grow, die, prefersDark, maxLight, spreadChance, spreadArea, supportTag);
-	}
-	protected WallMushroom(ExtendedProperties pProperties, int grow, int die, boolean prefersDark, int maxLight, int spreadChance, Vector2i spreadArea) {
-		this(pProperties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, null);
-	}
-	protected WallMushroom(int grow, int die, boolean prefersDark, int maxLight, int spreadChance, Vector2i spreadArea) {
-		this(defaultProps, grow, die, prefersDark, maxLight, spreadChance, spreadArea, null);
 	}
 
 	@Override
@@ -92,5 +95,9 @@ public class WallMushroom extends MushroomBlock {
 	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> state) {
 		super.createBlockStateDefinition(state);
 		state.add(FACING);
+	}
+
+	protected static BuildShroom.BuildWallMushroom create() {
+		return new BuildShroom.BuildWallMushroom();
 	}
 }

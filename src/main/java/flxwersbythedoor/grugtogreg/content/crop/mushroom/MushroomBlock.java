@@ -2,6 +2,7 @@ package flxwersbythedoor.grugtogreg.content.crop.mushroom;
 
 import net.dries007.tfc.common.blocks.ExtendedProperties;
 import net.dries007.tfc.common.blocks.plant.TFCBushBlock;
+import net.dries007.tfc.util.climate.ClimateRange;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.TagKey;
@@ -31,11 +32,11 @@ public abstract class MushroomBlock extends TFCBushBlock {
   protected final int spreadChance;
   /**
   * A {@link org.joml.Vector2i} that defines the horizontal and vertical radii of the mushroom's spread area.
-  * Unless {@link flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock.checkOffset} is specified, this is used when both checking and placing.
+  * Unless checkOffset is specified, this is used when both checking and placing.
   */
   protected final Vector2i spreadArea;
   /**
-  * This {@link org.joml.Vector2i}, if specified, is added to {@link flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock.spreadArea} while checking nearby mushrooms.
+  * This {@link org.joml.Vector2i}, if specified, is added to spreadArea while checking nearby mushrooms.
   */
   protected final Vector2i checkOffset;
   
@@ -71,10 +72,6 @@ public abstract class MushroomBlock extends TFCBushBlock {
 
   protected static final ExtendedProperties defaultProps = ExtendedProperties.of(Properties.copy(Blocks.BROWN_MUSHROOM)).sound(SoundType.FUNGUS);
 
-  /**
-  * The default constructor for {@Link}
-  */
-  @Deprecated
   protected MushroomBlock(
     ExtendedProperties pProperties,
     int grow,
@@ -83,7 +80,9 @@ public abstract class MushroomBlock extends TFCBushBlock {
     int maxLight,
     int spreadChance,
     Vector2i spreadArea,
-    TagKey<Block> supportTag
+    Vector2i checkOffset,
+    @Nullable TagKey<Block> supportTag,
+    @Nullable ClimateRange climate
   ) {
     super(pProperties);
     this.grow = grow;
@@ -92,15 +91,9 @@ public abstract class MushroomBlock extends TFCBushBlock {
     this.maxLight = prefersDark ? maxLight : -1;
     this.spreadChance = spreadChance;
     this.spreadArea = spreadArea;
+    this.checkOffset = checkOffset;
     this.supportTag = supportTag;
-  }
-  @Deprecated
-  protected MushroomBlock(ExtendedProperties pProperties, int grow, int die, int spreadChance, Vector2i spreadArea) {
-    this(pProperties, grow, die, false, -1, spreadChance, spreadArea, null);
-  }
-
-  protected MushroomBlock(Builder builder) {
-    this();
+    this.climate = climate;
   }
 
   @Override
@@ -148,7 +141,9 @@ public abstract class MushroomBlock extends TFCBushBlock {
   private Iterator<BlockPos> iterator(BlockPos pos) {
     int h = spreadArea.x;
     int v = spreadArea.y;
-    return BlockPos.betweenClosed(pos.offset(-h, -v, -h), pos.offset(h, v, h)).iterator();
+    int hO = checkOffset.x;
+    int vO = checkOffset.y;
+    return BlockPos.betweenClosed(pos.offset(-(h + hO), -(v + vO), -(h + hO)), pos.offset(h + hO, v + vO, h + hO)).iterator();
   }
 
   private BlockPos randPos(BlockPos pos, RandomSource rand) {
@@ -180,9 +175,5 @@ public abstract class MushroomBlock extends TFCBushBlock {
   @Override
   protected boolean mayPlaceOn(BlockState pState, BlockGetter pLevel, BlockPos pPos) {
     return pState.isSolidRender(pLevel, pPos) && ((supportTag != null) ? pState.is(supportTag) : true);
-  }
-
-  protected static class Builder {
-    
   }
 }
