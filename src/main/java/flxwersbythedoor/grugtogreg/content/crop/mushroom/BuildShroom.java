@@ -26,72 +26,70 @@ public class BuildShroom<T extends MushroomBlock> {
 	@Nullable
 	private ClimateRange climate = null;
 
+	public static BuildShroom<MushroomBlock> create() {
+		return new BuildShroom<MushroomBlock>();
+	}
+	public static BuildShroom<GroundMushroom> createGround() {
+		return new BuildShroom<GroundMushroom>();
+	}
+	public static BuildShroom<WallMushroom> createWall() {
+		return new BuildShroom<WallMushroom>();
+	}
+
 	public BuildShroom<T> spread(int spreadChance, Vector2i spreadArea, Vector2i checkOffset) {
-		BUILDER.spreadChance = spreadChance;
-		BUILDER.spreadArea = spreadArea;
-		BUILDER.checkOffset = checkOffset;
-		return BUILDER;
+		this.spreadChance = spreadChance;
+		this.spreadArea = spreadArea;
+		this.checkOffset = checkOffset;
+		return this;
 	}
 	public BuildShroom<T> spread(int sc, int sax, int say, int cox, int coy) {
-		return BUILDER.spread(sc, new Vector2i(sax, say), new Vector2i(cox, coy));
+		return this.spread(sc, new Vector2i(sax, say), new Vector2i(cox, coy));
 	}
 	public BuildShroom<T> spread(int sc, int sax, int say) {
-		return BUILDER.spread(sc, sax, say, this.checkOffset.x, this.checkOffset.y);
+		return this.spread(sc, sax, say, this.checkOffset.x, this.checkOffset.y);
 	}
 	public BuildShroom<T> spread(int sc, Vector2i v) {
-		return BUILDER.spread(sc, v, this.checkOffset);
+		return this.spread(sc, v, this.checkOffset);
 	}
 	public BuildShroom<T> spread(int sc) {
-		return BUILDER.spread(sc, this.spreadArea, this.checkOffset);
+		return this.spread(sc, this.spreadArea, this.checkOffset);
 	}
 
 	public BuildShroom<T> rule(int grow, int die) {
-		BUILDER.grow = grow;
-		BUILDER.die = die;
-		return BUILDER;
+		this.grow = grow;
+		this.die = die;
+		return this;
 	}
 
 	public BuildShroom<T> scotophilic(int maxLight) {
-		BUILDER.prefersDark = true;
-		BUILDER.maxLight = maxLight;
-		return BUILDER;
+		this.prefersDark = true;
+		this.maxLight = maxLight;
+		return this;
 	}
 	public BuildShroom<T> scotophilic() {
-		return BUILDER.scotophilic(13);
+		return this.scotophilic(13);
 	}
 
 	public BuildShroom<T> supportTag(TagKey<Block> tag) {
-		BUILDER.supportTag = tag;
-		return BUILDER;
+		this.supportTag = tag;
+		return this;
 	}
 
 	public BuildShroom<T> climate(ClimateRange climate) {
-		BUILDER.climate = climate;
-		return BUILDER;
+		this.climate = climate;
+		return this;
 	}
 
 	public BuildShroom<T> properties(ExtendedProperties props) {
-		BUILDER.properties = props;
-		return BUILDER;
+		this.properties = props;
+		return this;
 	}
 
 	public GroundMushroom buildGround() {
-		return this.MushroomBuilders.GROUND.get();
+		return new GroundMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
 	}
 
 	public WallMushroom buildWall() {
-		return this.MushroomBuilders.WALL.get();
-	}
-
-	protected enum MushroomBuilders {
-		GROUND(() -> new GroundMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate)),
-		WALL(() -> new WallMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate))
-		;
-
-		private final Supplier<? extends MushroomBlock> supp;
-		
-		private MushroomBuilders(Supplier<? extends MushroomBlock> supp) {
-			this.supp = supp;
-		}
+		return new WallMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
 	}
 }

@@ -58,8 +58,4 @@ public class GroundMushroom extends MushroomBlock {
 	public VoxelShape getShape(BlockState pState, BlockGetter pLevel, BlockPos pPos, CollisionContext pContext) {
 		return super.getShape(pState, pLevel, pPos, pContext);
 	}
-
-	protected static BuildShroom.BuildGroundMushroom create() {
-		return new BuildShroom.BuildGroundMushroom();
-	}
 }

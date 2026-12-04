@@ -96,8 +96,4 @@ public class WallMushroom extends MushroomBlock {
 		super.createBlockStateDefinition(state);
 		state.add(FACING);
 	}
-
-	protected static BuildShroom.BuildWallMushroom create() {
-		return new BuildShroom.BuildWallMushroom();
-	}
 }

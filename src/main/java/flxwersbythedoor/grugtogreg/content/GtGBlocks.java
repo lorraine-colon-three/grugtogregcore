@@ -3,8 +3,6 @@ package flxwersbythedoor.grugtogreg.content;
 import com.simibubi.create.api.behaviour.display.DisplaySource;
 import com.tterrag.registrate.util.entry.BlockEntry;
 import flxwersbythedoor.grugtogreg.batteries.LeadAcidBattery;
-import flxwersbythedoor.grugtogreg.content.crop.grape.DeadGrapeBlock;
-import flxwersbythedoor.grugtogreg.content.crop.mushroom.GroundMushroom;
 import flxwersbythedoor.grugtogreg.content.crop.mushroom.GtGMushrooms;
 import flxwersbythedoor.grugtogreg.content.crop.mushroom.MushroomBlock;
 import net.dries007.tfc.common.blocks.ExtendedProperties;
