@@ -98,12 +98,11 @@ public abstract class MushroomBlock extends TFCBushBlock {
 
   @Override
   public void randomTick(BlockState pState, ServerLevel pLevel, BlockPos pPos, RandomSource pRandom) {
-    pState = getStateForGrowth(0, pState, pLevel, pPos);
     final int lightInfluence = this.prefersDark ? pLevel.getRawBrightness(pPos, 0) + 1 : 1;
     final int rand = pRandom.nextInt(lightInfluence * spreadChance);
     if (pState.getValue(AGE) == 0) {
       if (rand == 0) {
-        pLevel.setBlock(pPos, getStateForGrowth(0, pState, pLevel, pPos), 2);
+        pLevel.setBlock(pPos, getStateForGrowth(1, pState, pLevel, pPos), 2);
       }
       return;
     }
@@ -126,7 +125,7 @@ public abstract class MushroomBlock extends TFCBushBlock {
         BlockPos pos1 = randPos(pPos, pRandom);
 
         if (pLevel.isEmptyBlock(pos1) && pState.canSurvive(pLevel, pos1)) {
-          pLevel.setBlock(pos1, getStateForGrowth(0, pState, pLevel, pPos), 2);
+          pLevel.setBlock(pos1, getStateForGrowth(0, pState, pLevel, pos1), 2);
         }
       } else if (pState.getValue(AGE) == 0) {
         pLevel.setBlock(pPos, getStateForGrowth(1, pState, pLevel, pPos), 2);

@@ -7,15 +7,20 @@ import com.tterrag.registrate.util.entry.ItemEntry;
 
 import com.gregtechceu.gtceu.api.item.ComponentItem;
 import flxwersbythedoor.grugtogreg.batteries.VoltedElectricStats;
+import flxwersbythedoor.grugtogreg.content.crop.mushroom.GtGMushrooms;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.ItemLike;
 import com.tterrag.registrate.util.nullness.NonNullConsumer;
+import net.minecraftforge.registries.DeferredRegister;
 
+import static flxwersbythedoor.grugtogreg.GrugToGreg.MODID;
 import static flxwersbythedoor.grugtogreg.GrugToGreg.REGISTRATE;
 
 @SuppressWarnings("unused")
 public class GtGItems {
-	//public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, MODID);
+	public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, MODID);
 // --------------------- //
 /* Electrical Components */
 // --------------------- //
@@ -37,7 +42,7 @@ public class GtGItems {
 // --------------------- //
 
 	public static final ItemEntry<BlockItem> PORTOBELLO = REGISTRATE
-			.item("mushroom/portobello", props -> new BlockItem(GtGBlocks.BUTTON.get(), props))
+			.item("mushroom/portobello", props -> new BlockItem(GtGBlocks.MUSHROOM.get(GtGMushrooms.BUTTON).get(), props))
 			.lang("Portobello Mushroom")
 			.register();
 

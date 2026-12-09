@@ -9,6 +9,7 @@ import org.joml.Vector2i;
 import javax.annotation.Nullable;
 
 public class BuildShroom<T extends MushroomBlock> {
+	private final Class<T> c;
 	private ExtendedProperties properties = T.defaultProps;
 
 	private int spreadChance = 3;
@@ -26,14 +27,18 @@ public class BuildShroom<T extends MushroomBlock> {
 	@Nullable
 	private ClimateRange climate = null;
 
+	private BuildShroom(Class<T> c) {
+		this.c = c;
+	}
+
 	public static BuildShroom<MushroomBlock> create() {
-		return new BuildShroom<MushroomBlock>();
+		return new BuildShroom<>(MushroomBlock.class);
 	}
 	public static BuildShroom<GroundMushroom> createGround() {
-		return new BuildShroom<GroundMushroom>();
+		return new BuildShroom<>(GroundMushroom.class);
 	}
 	public static BuildShroom<WallMushroom> createWall() {
-		return new BuildShroom<WallMushroom>();
+		return new BuildShroom<>(WallMushroom.class);
 	}
 
 	public BuildShroom<T> spread(int spreadChance, Vector2i spreadArea, Vector2i checkOffset) {
@@ -91,5 +96,15 @@ public class BuildShroom<T extends MushroomBlock> {
 
 	public WallMushroom buildWall() {
 		return new WallMushroom(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate);
+	}
+
+	public MushroomBlock build() {
+		if (c == WallMushroom.class) {
+			return this.buildWall();
+		}
+		if (c == GroundMushroom.class) {
+			return this.buildGround();
+		}
+		return new MushroomBlock(properties, grow, die, prefersDark, maxLight, spreadChance, spreadArea, checkOffset, supportTag, climate) {};
 	}
 }

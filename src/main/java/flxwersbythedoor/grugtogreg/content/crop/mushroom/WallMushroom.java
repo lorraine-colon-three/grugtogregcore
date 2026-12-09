@@ -6,6 +6,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.TagKey;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelReader;
@@ -71,7 +72,7 @@ public class WallMushroom extends MushroomBlock {
 		for (Direction d : ds) {
 			if (d.getAxis().isHorizontal()) {
 				state = state.setValue(FACING, d.getOpposite());
-				if (!level.getBlockState(pos.relative(d)).canBeReplaced(pContext) && state.canSurvive(level, pos)) {
+				if (!level.getBlockState(pos.relative(d)).canBeReplaced(pContext) && this.canSurvive(state, level, pos)) {
 					return state;
 				}
 			}
@@ -81,12 +82,11 @@ public class WallMushroom extends MushroomBlock {
 
 	@Override
 	protected BlockState getStateForGrowth(@Range(from = 0, to = 2) int age, BlockState currentState, ServerLevel level, BlockPos pos) {
-		if (currentState.canSurvive(level, pos)) return currentState;
-		BlockState state = this.defaultBlockState();
+		if (currentState.canSurvive(level, pos) && age != 0) return currentState.setValue(AGE, age);
+		BlockState state = this.defaultBlockState().setValue(AGE, age);
 		for (Direction dir : FACING.getPossibleValues()) {
-			if (state.setValue(FACING, dir).canSurvive(level, pos)) {
-				return state.setValue(AGE, age);
-			}
+			state = state.setValue(FACING, dir);
+			if (state.canSurvive(level, pos)) return state;
 		}
 		return null;
 	}
