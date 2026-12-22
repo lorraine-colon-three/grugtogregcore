@@ -1,4 +1,4 @@
-package flxwersbythedoor.grugtogreg.mixin.world;
+package flxwersbythedoor.grugtogreg.mixin.world.surface.builder;
 
 import net.dries007.tfc.world.surface.builder.MountainSurfaceBuilder;
 import org.spongepowered.asm.mixin.Mixin;

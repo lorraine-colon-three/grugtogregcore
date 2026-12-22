@@ -115,6 +115,7 @@ dependencies {
 
     /* tfc */                   implementation(fg.deobf("maven.modrinth:JaCEZUhg:XJqVIULL"))
     /* patchouli */             implementation(fg.deobf("maven.modrinth:patchouli:1.20.1-85-forge"))
+    /* world preview */         runtimeOnly(fg.deobf("maven.modrinth:yp9Ot3YC:2hMb8aJ5"))
 
     /* gregtech */              implementation(fg.deobf("maven.modrinth:7tG215v7:yLwvjuvy")) {transitive = false}
     /* low-drag lib */          implementation(fg.deobf("maven.modrinth:B1CBVXHX:YSOP0G6O")) {transitive = false}
@@ -144,6 +145,8 @@ dependencies {
 
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:15.20.0.115"))
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:15.20.0.115"))
+
+    runtimeOnly(fg.deobf("maven.modrinth:uCdwusMi:OyenP0BB"))
 }
 
 mixin {

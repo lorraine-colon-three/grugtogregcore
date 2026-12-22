@@ -4,8 +4,11 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "grugtogreg.refmap.json",
   "mixins": [
-    "world.BiomeNoiseMixin",
-    "world.MountainDirtMixin"
+    "world.biome.BiomeNoiseMixin",
+    "world.surface.builder.MountainDirtMixin",
+    "world.biome.TFCBiomeMixin",
+    "world.region.AddMountainMixin",
+    "world.region.ChooseRocksMixin"
   ],
   "client": [
   ],
