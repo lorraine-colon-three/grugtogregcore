@@ -8,10 +8,8 @@ import org.jetbrains.annotations.Range;
 // https://www.shadertoy.com/view/wXcfWn
 public class ErosionFilter implements Noise2D {
 	private static final double TAU = Math.PI * 2;
-	private static final RandomSource rand = RandomSource.createNewThreadLocalInstance();
 
 	private final long seed;
-	private final double[] hashXY;
 
 	private double erosionScale = 0.33;
 	private double erosionStrength = 0.11;
@@ -38,8 +36,6 @@ public class ErosionFilter implements Noise2D {
 	) {
 		this.seed = seed;
 		this.target = target;
-		rand.setSeed(seed);
-		hashXY = new double[] {rand.nextDouble(), rand.nextDouble()};
 	}
 
 	// Advanced Terrain Erosion Filter copyright (c) 2025 Rune Skovbo Johansen
@@ -133,11 +129,11 @@ public class ErosionFilter implements Noise2D {
 	/* ----------------- */
 
 	private double[] hash(double hX, double hY) {
-		hX = hX * hashXY[0] + hashXY[1];
-		hY = hY * hashXY[1] + hashXY[0];
+		hX = hX * 0.3183099 + 0.3678794;
+		hY = hY * 0.3183099 + 0.3678794;
 
-		double rX = -1.0 + 2.0 * fract(16.0 * hashXY[0] * fract(hX * hY * (hX * hY)));
-		double rY = -1.0 + 2.0 * fract(16.0 * hashXY[1] * fract(hX * hY * (hX * hY)));
+		double rX = -1.0 + 2.0 * fract(16.0 * 0.3183099 * fract(hX * hY * (hX * hY)));
+		double rY = -1.0 + 2.0 * fract(16.0 * 0.3678794 * fract(hX * hY * (hX * hY)));
 
 		return new double[] {rX, rY};
 	}
