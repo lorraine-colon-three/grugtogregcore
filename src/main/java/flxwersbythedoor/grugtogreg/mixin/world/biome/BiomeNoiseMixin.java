@@ -38,6 +38,7 @@ public abstract class BiomeNoiseMixin {
 				.octaves(6)
 				.spread(0.05f)
 				.abs()
+				.map(Math::sqrt)
 				.scaled(-0.4f, 0.2f);
 		final Noise2D hills = new OpenSimplex2D(seed + 15) // smaller version of the mountain noise
 				.octaves(3)
@@ -64,7 +65,7 @@ public abstract class BiomeNoiseMixin {
 			final double scaled = scaleHeight * x0 * multi;
 			final double sea_level = sign ? SEA_LEVEL_Y * 0.875 : SEA_LEVEL_Y;
 
-			return sea_level + baseHeight + x;//scaled;
+			return sea_level + baseHeight + scaled;
 		});
 
 
