@@ -29,14 +29,11 @@ public abstract class BiomeNoiseMixin {
 	) {
 		final boolean sign = baseHeight < 0;
 
-		final Noise2D ridged = ErosionNoise.erodedNoise(seed,
-						new OpenSimplex2D(seed + 1) // base noise
-								.octaves(4)
-								.spread(0.004f)  //0.004f)
-								.scaled(0, 1)
-								.ridged(),
-						1)
-				.scaled(0, 1);
+		final Noise2D ridged = new OpenSimplex2D(seed + 1) // base noise
+				.octaves(4)
+				.spread(0.004f)  //0.004f)
+				.scaled(0, 1)
+				.ridged();
 		final Noise2D detail = new OpenSimplex2D(seed + 3) // adds some detail
 				.octaves(6)
 				.spread(0.05f)
