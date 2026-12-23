@@ -57,16 +57,11 @@ public abstract class BiomeNoiseMixin {
 
 		if (sign) premapped.map(x -> (x*Math.abs(x))/2);
 
-		final Noise2D eroded = new OpenSimplex2D(seed)
-				.octaves(2)
-				.scaled(-1, 1)
-				.spread(0.004f);
-
 		final Noise2D baseNoise = premapped.map(x -> {
 			// final double x0 = 0.125f * Math.pow((3*x - 1), 3) + (3*x)/5; // unused powerscaling
-			//final double multi = sign ? 4.5 : 6.5;
-			//final double x0 = sign ? x * 0.9 - x * 0.1 : x;
-			//final double scaled = scaleHeight * x0 * multi;
+			final double multi = sign ? 4.5 : 6.5;
+			final double x0 = sign ? x * 0.9 - x * 0.1 : x;
+			final double scaled = scaleHeight * x0 * multi;
 			final double sea_level = sign ? SEA_LEVEL_Y * 0.875 : SEA_LEVEL_Y;
 
 			return sea_level + baseHeight + x;//scaled;
