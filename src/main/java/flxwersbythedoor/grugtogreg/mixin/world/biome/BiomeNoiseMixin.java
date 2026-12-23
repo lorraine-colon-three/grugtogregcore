@@ -1,6 +1,6 @@
 package flxwersbythedoor.grugtogreg.mixin.world.biome;
 
-import flxwersbythedoor.grugtogreg.world.noise.ErosionFilter;
+import flxwersbythedoor.grugtogreg.world.noise.ErosionNoise;
 import net.dries007.tfc.world.biome.BiomeNoise;
 import net.dries007.tfc.world.noise.Noise2D;
 import net.dries007.tfc.world.noise.OpenSimplex2D;
@@ -29,11 +29,14 @@ public abstract class BiomeNoiseMixin {
 	) {
 		final boolean sign = baseHeight < 0;
 
-		final Noise2D ridged = new OpenSimplex2D(seed + 1) // base noise
-				.octaves(4)
-				.spread(0.004f)
-				.scaled(0, 1)
-				.ridged();
+		final Noise2D ridged = ErosionNoise.erodedNoise(seed,
+						new OpenSimplex2D(seed + 1) // base noise
+								.octaves(4)
+								.spread(0.004f)  //0.004f)
+								.scaled(0, 1)
+								.ridged(),
+						1)
+				.scaled(0, 1);
 		final Noise2D detail = new OpenSimplex2D(seed + 3) // adds some detail
 				.octaves(6)
 				.spread(0.05f)
@@ -57,14 +60,19 @@ public abstract class BiomeNoiseMixin {
 
 		if (sign) premapped.map(x -> (x*Math.abs(x))/2);
 
+		final Noise2D eroded = new OpenSimplex2D(seed)
+				.octaves(2)
+				.scaled(-1, 1)
+				.spread(0.004f);
+
 		final Noise2D baseNoise = premapped.map(x -> {
 			// final double x0 = 0.125f * Math.pow((3*x - 1), 3) + (3*x)/5; // unused powerscaling
-			final double multi = sign ? 4.5 : 6.5;
-			final double x0 = sign ? x * 0.9 - x * 0.1 : x;
-			final double scaled = scaleHeight * x0 * multi;
+			//final double multi = sign ? 4.5 : 6.5;
+			//final double x0 = sign ? x * 0.9 - x * 0.1 : x;
+			//final double scaled = scaleHeight * x0 * multi;
 			final double sea_level = sign ? SEA_LEVEL_Y * 0.875 : SEA_LEVEL_Y;
 
-			return sea_level + baseHeight + scaled;
+			return sea_level + baseHeight + x;//scaled;
 		});
 
 
