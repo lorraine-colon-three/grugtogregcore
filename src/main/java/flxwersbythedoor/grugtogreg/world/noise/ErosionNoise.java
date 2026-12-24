@@ -40,12 +40,12 @@ public class ErosionNoise {
 			final double erosionDetail = 1.5;
 			final double[] erosionRounding = {0.1, 0.0, 0.1, 2.0};
 			final double[] erosionOnset = {1.25, 1.25, 2.8, 1.5};
-			final Vector2 assumedSlope = new Vector2(0.7, 0.5);
+			final Vector2 assumedSlope = new Vector2(0.7, 1.0);
 			final double erosionScale = 64;
 			final int octaves = 3;
 			final double lacunarity = 2.0;
 			final double gain = 0.5;
-			final double cellScale = 0.07;
+			final double cellScale = 0.7;
 			final double normalization = 0.5;
 
 			return erosionFilter(
@@ -104,8 +104,7 @@ public class ErosionNoise {
 		double initialHeight = height;
 		Vector2 initialSlope = slope;
 		double freq = 1.0 / (scale * cellScale);
-		double slopeLength = Math.max(Math.sqrt(slope.x*slope.x + slope.y* slope.y), 1e-10);
-		double magnitude = 0;
+		double slopeLength = Math.max(Math.sqrt(slope.x*slope.x + slope.y*slope.y), 0);
 		double roundMult = 1;
 
 		double rfi = Mth.lerp(rY, rX, Mth.clamp(fadeTarget + 0.5, 0, 1)) * rZ;
@@ -116,8 +115,8 @@ public class ErosionNoise {
 		double rmft = fadeTarget;
 
 		Vector2 gullySlope = new Vector2(
-				Mth.lerp(slope.x, slope.x / slopeLength * assumedSlope.y, assumedSlope.x),
-				Mth.lerp(slope.y, slope.y / slopeLength * assumedSlope.y, assumedSlope.x)
+				Mth.lerp(slope.x, slope.x / slopeLength * assumedSlope.x, assumedSlope.y),
+				Mth.lerp(slope.y, slope.y / slopeLength * assumedSlope.x, assumedSlope.y)
 		);
 
 		for (int i = 0; i < octaves; i++) {
@@ -146,10 +145,9 @@ public class ErosionNoise {
 			double fgX = Mth.lerp(fadeTarget, gX * gullyWeight, combi);
 			double fgY = Mth.lerp(0, gY * gullyWeight, combi);
 			double fgZ = Mth.lerp(0, gZ * gullyWeight, combi);
-			height += fgX * strength;
-			slope.x += fgZ * strength;
-			slope.y += fgY * strength;
-			magnitude += strength;
+			initialHeight += fgX * strength;
+			initialSlope.x += fgZ * strength;
+			initialSlope.y += fgY * strength;
 
 			fadeTarget += fgX;
 
@@ -166,7 +164,7 @@ public class ErosionNoise {
 			roundMult *= rW;
 		}
 
-		return height;
+		return initialHeight;
 	}
 
 	private static double[] phacelle(
@@ -202,13 +200,13 @@ public class ErosionNoise {
 						fractPoint.y - oY - randomOffset.y
 				);
 
-				double sqrDist = v.x * v.y + v.x * v.y;
+				double sqrDist = v.x * v.x + v.y * v.y;
 				double wt = Math.exp(-sqrDist * 2);
 
 				wt = Math.max(0, wt - 0.01111);
 				wtS += wt;
 
-				double wave = (v.x * v.y + side.x * side.y) + offset;
+				double wave = (v.x * side.x + v.y * side.y) + offset;
 
 				d.x += Math.cos(wave) * wt;
 				d.y += Math.sin(wave) * wt;
@@ -216,7 +214,7 @@ public class ErosionNoise {
 		}
 
 		Vector2 interpolated = new Vector2(d.x / wtS, d.y / wtS);
-		double magnitude = Math.sqrt(interpolated.x * interpolated.y + interpolated.x * interpolated.y);
+		double magnitude = Math.sqrt(interpolated.x * interpolated.x + interpolated.y * interpolated.y);
 		magnitude = Math.max(1.0 - norm, magnitude);
 
 		return new double[] {
@@ -236,7 +234,7 @@ public class ErosionNoise {
 
 	private static double[] safeNormalize(double x, double y) {
 		double l = Math.sqrt(x*x+y*y);
-		return Math.abs(l) > 0 ? new double[] {x / l, y / l} : new double[] {x, y};
+		return Math.abs(l) > 1e-10 ? new double[] {x / l, y / l} : new double[] {x, y};
 	}
 
 	/**
