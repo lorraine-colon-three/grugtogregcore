@@ -45,7 +45,7 @@ public class ErosionNoise {
 			final int octaves = 3;
 			final double lacunarity = 2.0;
 			final double gain = 0.5;
-			final double cellScale = 0.7;
+			final double cellScale = 0.8;
 			final double normalization = 0.5;
 
 			return erosionFilter(
@@ -111,8 +111,8 @@ public class ErosionNoise {
 		double combi = powInv(smooth(slopeLength * oX, rfi * oX), 2);
 
 		// ridgemap
-		double rmc = powInv(slopeLength * oZ, 2);
-		double rmft = fadeTarget;
+		// double rmc = powInv(slopeLength * oZ, 2);
+		// double rmft = fadeTarget;
 
 		Vector2 gullySlope = new Vector2(
 				Mth.lerp(slope.x, slope.x / slopeLength * assumedSlope.x, assumedSlope.y),
@@ -120,12 +120,10 @@ public class ErosionNoise {
 		);
 
 		for (int i = 0; i < octaves; i++) {
+			double[] normGS = safeNormalize(gullySlope.x, gullySlope.y);
 			double[] pNoise = phacelle(
 					new Vector2(point.x * freq, point.y * freq),
-					new Vector2(
-							safeNormalize(gullySlope.x, gullySlope.y)[0],
-							safeNormalize(gullySlope.x, gullySlope.y)[1]
-					),
+					new Vector2(normGS[0], normGS[1]),
 					cellScale, 0.25, normalization,
 					seed
 			);
@@ -136,8 +134,8 @@ public class ErosionNoise {
 			pSide.y *= -freq;
 
 			double sloping = Math.abs(pInterp.y);
-			gullySlope.y += Math.signum(pInterp.y) * pSide.x * strength * gullyWeight;
-			gullySlope.x += Math.signum(pInterp.y) * pSide.y * strength * gullyWeight;
+			gullySlope.x += Math.signum(pInterp.y) * pSide.x * strength * gullyWeight;
+			gullySlope.y += Math.signum(pInterp.y) * pSide.y * strength * gullyWeight;
 
 			double gX = pInterp.x;
 			double gY = pInterp.y * pSide.x;
@@ -146,18 +144,18 @@ public class ErosionNoise {
 			double fgY = Mth.lerp(0, gY * gullyWeight, combi);
 			double fgZ = Mth.lerp(0, gZ * gullyWeight, combi);
 			initialHeight += fgX * strength;
-			initialSlope.x += fgZ * strength;
-			initialSlope.y += fgY * strength;
+			initialSlope.x += fgY * strength;
+			initialSlope.y += fgZ * strength;
 
-			fadeTarget += fgX;
+			fadeTarget = fgX;
 
 			double rfo = Mth.lerp(rY, rX, Mth.clamp(pInterp.x + 0.5, 0, 1)) * roundMult;
 			double newMask = powInv(smooth(sloping * oY, rfo * oY), 2);
 			combi = powInv(combi, detail) * newMask;
 
-			rmft = Mth.lerp(rmft, gX, rmc);
-			double nrmc = powInv(sloping * oW, 2);
-			rmc = rmc * nrmc;
+			// rmft = Mth.lerp(rmft, gX, rmc);
+			// double nrmc = powInv(sloping * oW, 2);
+			// rmc = rmc * nrmc;
 
 			strength *= gain;
 			freq *= lacunarity;

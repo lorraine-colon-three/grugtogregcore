@@ -65,16 +65,7 @@ public abstract class BiomeNoiseMixin {
 
 		if (sign) premapped.map(x -> (x*Math.abs(x))/2);
 
-		final Noise2D noneroded = new OpenSimplex2D(seed + 4)
-				.spread(0.008)
-				.octaves(2)
-				.scaled(SEA_LEVEL_Y, SEA_LEVEL_Y + 240);
-		final Noise2D eroded = ErosionNoise.erodedNoise(
-				seed,
-				noneroded,
-				240);
-		/*
-		final Noise2D baseNoise = eroded.map(x -> {
+		final Noise2D noneroded = premapped.map(x -> {
 			// final double x0 = 0.125f * Math.pow((3*x - 1), 3) + (3*x)/5; // unused powerscaling
 			final double multi = sign ? 4.5 : 6.5;
 			final double x0 = sign ? x * 0.9 - x * 0.1 : x;
@@ -83,7 +74,14 @@ public abstract class BiomeNoiseMixin {
 
 			return sea_level + baseHeight + scaled;
 		});
-		*/
+
+
+
+		final Noise2D eroded = ErosionNoise.erodedNoise(
+				seed,
+				noneroded,
+				-320);
+
 		final Noise2D baseNoise = eroded;
 
 		// Cliff noise consists of noise that's been artificially clamped over half the domain, which is then selectively added above a base height level
