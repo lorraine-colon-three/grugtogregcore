@@ -1,5 +1,6 @@
 package flxwersbythedoor.grugtogreg.mixin.world.biome;
 
+import flxwersbythedoor.grugtogreg.world.biome.GtGBiomeNoise;
 import net.dries007.tfc.world.biome.*;
 import net.dries007.tfc.world.river.RiverBlendType;
 import net.dries007.tfc.world.surface.builder.MountainSurfaceBuilder;
@@ -47,7 +48,7 @@ public final class TFCBiomeMixin {
 			"plateau",
 			builder()
 					.heightmap(seed -> BiomeNoise
-							.hills(seed, 60, 70))
+							.hills(seed, 70, 80))
 					.surface(MountainSurfaceBuilder.INSTANCE)
 					.spawnable()
 					.type(RiverBlendType.TALL_CANYON)
@@ -67,20 +68,53 @@ public final class TFCBiomeMixin {
 	@Final
 	public static final BiomeExtension VOLCANIC_MOUNTAINS = register(
 			"volcanic_mountains", builder()
-					.heightmap(seed -> BiomeNoise
-							.mountains(seed, 12, 36))
+					.heightmap(seed -> GtGBiomeNoise
+							.mountains(seed, 24 - 80, 128))
 					.surface(MountainSurfaceBuilder.INSTANCE)
 					.volcanoes(4, 35, 80, 120)
-					//.type(RiverBlendType.CAVE));
-					.noRivers());
+					.type(RiverBlendType.CAVE));
+	@Shadow
+	@Final
 	public static final BiomeExtension VOLCANIC_OCEANIC_MOUNTAINS = register(
 			"volcanic_oceanic_mountains", builder()
-					.heightmap(seed -> BiomeNoise
-							.mountains(seed, -24, 24))
+					.heightmap(seed -> GtGBiomeNoise
+							.mountains(seed, -32 - 80, 112))
 					.surface(MountainSurfaceBuilder.INSTANCE)
 					.aquiferHeightOffset(-8)
 					.salty()
 					.volcanoes(3, 80, 140, 80)
 					//.type(RiverBlendType.CAVE));
 					.noRivers());
+	@Shadow
+	@Final
+	public static final BiomeExtension MOUNTAINS = register(
+			"mountains",
+			builder()
+					.heightmap(seed -> GtGBiomeNoise
+							.mountains(seed, 32 - 80, 160))
+					.surface(MountainSurfaceBuilder.INSTANCE)
+					.spawnable()
+					.type(RiverBlendType.CAVE));
+	@Shadow
+	@Final
+	public static final BiomeExtension OLD_MOUNTAINS = register(
+			"old_mountains",
+			builder()
+					.heightmap(seed -> GtGBiomeNoise
+							.mountains(seed, 24 - 80, 144))
+					.surface(MountainSurfaceBuilder.INSTANCE)
+					.spawnable()
+					.type(RiverBlendType.CAVE));
+	@Shadow
+	@Final
+	public static final BiomeExtension OCEANIC_MOUNTAINS = register(
+			"oceanic_mountains",
+			builder()
+					.heightmap(seed -> GtGBiomeNoise
+							.mountains(seed, -48 - 80, 128))
+					.surface(MountainSurfaceBuilder.INSTANCE)
+					.aquiferHeightOffset(-8)
+					.salty()
+					.spawnable()
+					.type(RiverBlendType.CAVE));
 }

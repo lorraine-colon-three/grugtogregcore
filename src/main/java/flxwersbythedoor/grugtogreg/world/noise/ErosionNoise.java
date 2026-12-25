@@ -28,7 +28,7 @@ public class ErosionNoise {
 
 	public static Noise2D erodedNoise(long seed, Noise2D input, double inputAmplitude) {
 		return (x, y) -> {
-			final double inputHeight = input.noise(x, y);
+			double inputHeight = input.noise(x, y);
 			final Vector2 slope = new Vector2(
 					0.5 * (input.noise(x + 1, y) - input.noise(x - 1, y)),
 					0.5 * (input.noise(x, y + 1) - input.noise(x, y - 1))
@@ -38,21 +38,21 @@ public class ErosionNoise {
 			final double erosionStrength = 0.22;
 			final double erosionGullyWeight = 0.5;
 			final double erosionDetail = 1.5;
-			final double[] erosionRounding = {0.1, 0.0, 0.1, 2.0};
-			final double[] erosionOnset = {1.25, 1.25, 2.8, 1.5};
-			final Vector2 assumedSlope = new Vector2(0.7, 1.0);
+			final double[] erosionRounding = {0.1, 0.025, 0.1, 1.5};
+			final double[] erosionOnset = {1.25, 1.25};
+			final Vector2 assumedSlope = new Vector2(0.7, 0.75);
 			final double erosionScale = 64;
 			final int octaves = 3;
 			final double lacunarity = 2.0;
 			final double gain = 0.5;
-			final double cellScale = 0.8;
+			final double cellScale = 0.7;
 			final double normalization = 0.5;
 
 			return erosionFilter(
 					new Vector2(x, y), inputHeight, slope, fadeTarget,
 					erosionStrength, erosionGullyWeight, erosionDetail,
 					erosionRounding[0], erosionRounding[1], erosionRounding[2], erosionRounding[3],
-					erosionOnset[0], erosionOnset[1], erosionOnset[2], erosionOnset[3],
+					erosionOnset[0], erosionOnset[1],
 					assumedSlope, erosionScale, octaves, lacunarity, gain, cellScale, normalization, seed);
 		};
 	}
@@ -92,7 +92,8 @@ public class ErosionNoise {
 			Vector2 point, double height, Vector2 slope,
 			double fadeTarget, double strength, @Range(from = 0, to = 1) double gullyWeight, double detail,
 			double rX, double rY, double rZ, double rW,
-			double oX, double oY, double oZ, double oW,
+			// The rounding values could be replaced with two Vector2s: rounding and rounding multiplier.
+			double oX, double oY, // The oZ and oW values were unused, since the ridgemap is never used.
 			Vector2 assumedSlope,
 			double scale, int octaves, double lacunarity,
 			double gain, double cellScale, double normalization,
@@ -109,10 +110,6 @@ public class ErosionNoise {
 
 		double rfi = Mth.lerp(rY, rX, Mth.clamp(fadeTarget + 0.5, 0, 1)) * rZ;
 		double combi = powInv(smooth(slopeLength * oX, rfi * oX), 2);
-
-		// ridgemap
-		// double rmc = powInv(slopeLength * oZ, 2);
-		// double rmft = fadeTarget;
 
 		Vector2 gullySlope = new Vector2(
 				Mth.lerp(slope.x, slope.x / slopeLength * assumedSlope.x, assumedSlope.y),
@@ -143,9 +140,9 @@ public class ErosionNoise {
 			double fgX = Mth.lerp(fadeTarget, gX * gullyWeight, combi);
 			double fgY = Mth.lerp(0, gY * gullyWeight, combi);
 			double fgZ = Mth.lerp(0, gZ * gullyWeight, combi);
-			initialHeight += fgX * strength;
-			initialSlope.x += fgY * strength;
-			initialSlope.y += fgZ * strength;
+			height += fgX * strength;
+			slope.x += fgY * strength;
+			slope.y += fgZ * strength;
 
 			fadeTarget = fgX;
 
@@ -153,16 +150,12 @@ public class ErosionNoise {
 			double newMask = powInv(smooth(sloping * oY, rfo * oY), 2);
 			combi = powInv(combi, detail) * newMask;
 
-			// rmft = Mth.lerp(rmft, gX, rmc);
-			// double nrmc = powInv(sloping * oW, 2);
-			// rmc = rmc * nrmc;
-
 			strength *= gain;
 			freq *= lacunarity;
 			roundMult *= rW;
 		}
 
-		return initialHeight;
+		return height - initialHeight;
 	}
 
 	private static double[] phacelle(
